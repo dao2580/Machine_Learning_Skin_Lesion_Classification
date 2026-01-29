@@ -1,0 +1,6 @@
+case_num: 1
+diagnosis: basal cell carcinoma
+derm_meta: NEL/Nel026.jpg
+clinic_meta: NEL/NEL025.JPG
+derm_path: C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NEL\Nel026.jpg
+clinic_path: C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NEL\NEL025.JPG

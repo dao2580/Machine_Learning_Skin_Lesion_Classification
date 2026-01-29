@@ -1,0 +1,84 @@
+{
+  "missing_values_per_column": {
+    "case_num": 0,
+    "diagnosis": 0,
+    "seven_point_score": 0,
+    "pigment_network": 0,
+    "streaks": 0,
+    "pigmentation": 0,
+    "regression_structures": 0,
+    "dots_and_globules": 0,
+    "blue_whitish_veil": 0,
+    "vascular_structures": 0,
+    "level_of_diagnostic_difficulty": 0,
+    "elevation": 0,
+    "location": 0,
+    "sex": 0,
+    "management": 0,
+    "clinic": 0,
+    "derm": 0,
+    "case_id": 984,
+    "notes": 1002
+  },
+  "empty_string_counts": {
+    "diagnosis": 0,
+    "pigment_network": 0,
+    "streaks": 0,
+    "pigmentation": 0,
+    "regression_structures": 0,
+    "dots_and_globules": 0,
+    "blue_whitish_veil": 0,
+    "vascular_structures": 0,
+    "level_of_diagnostic_difficulty": 0,
+    "elevation": 0,
+    "location": 0,
+    "sex": 0,
+    "management": 0,
+    "clinic": 0,
+    "derm": 0,
+    "case_id": 0,
+    "notes": 0
+  },
+  "diagnosis_distribution": {
+    "clark nevus": 399,
+    "melanoma (less than 0.76 mm)": 102,
+    "reed or spitz nevus": 79,
+    "melanoma (in situ)": 64,
+    "melanoma (0.76 to 1.5 mm)": 53,
+    "seborrheic keratosis": 45,
+    "basal cell carcinoma": 42,
+    "dermal nevus": 33,
+    "vascular lesion": 29,
+    "blue nevus": 28,
+    "melanoma (more than 1.5 mm)": 28,
+    "lentigo": 24,
+    "dermatofibroma": 20,
+    "congenital nevus": 17,
+    "melanosis": 16,
+    "combined nevus": 13,
+    "miscellaneous": 8,
+    "recurrent nevus": 6,
+    "melanoma metastasis": 4,
+    "melanoma": 1
+  },
+  "image_size_stats": {
+    "height": {
+      "min": 474,
+      "max": 532,
+      "mean": 511.8674579624134,
+      "median": 512.0
+    },
+    "width": {
+      "min": 512,
+      "max": 768,
+      "mean": 767.4935707220574,
+      "median": 768.0
+    },
+    "channels": {
+      "min": 3,
+      "max": 3,
+      "mean": 3.0,
+      "median": 3.0
+    }
+  }
+}

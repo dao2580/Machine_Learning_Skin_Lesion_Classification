@@ -1,0 +1,35 @@
+################################
+# OUTPUTS (auto-generated)
+################################
+*output*
+*outputs*
+
+# cụ thể hơn cho chắc
+step2_outputs/
+step3_outputs*/
+step4_outputs*/
+step5_outputs*/
+step6_outputs*/
+step7_outputs*/
+test_single_image_outputs/
+
+################################
+# Images / binaries
+################################
+*.png
+*.jpg
+*.jpeg
+*.bmp
+
+################################
+# numpy / torch / keras
+################################
+*.npy
+*.npz
+*.h5
+*.pt
+*.pth
+
+
+.venv
+derm7pt

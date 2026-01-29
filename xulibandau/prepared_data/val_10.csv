@@ -1,0 +1,102 @@
+case_num,img_rel,img_path,diagnosis,label
+828,NDL/Ndl091.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NDL\Ndl091.jpg,melanosis,0
+21,NML/Nml102.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NML\Nml102.jpg,basal cell carcinoma,1
+227,Adl/Adl362.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Adl\Adl362.jpg,clark nevus,0
+96,NCL/Ncl079.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NCL\Ncl079.jpg,clark nevus,0
+398,FFL/Ffl014.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\FFL\Ffl014.jpg,clark nevus,0
+571,New/newl012.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\New\newl012.jpg,lentigo,0
+515,NML/Nml065.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NML\Nml065.jpg,dermal nevus,0
+282,A1l/Aal008.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\A1l\Aal008.jpg,clark nevus,0
+948,NFL/Nfl024.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NFL\Nfl024.jpg,seborrheic keratosis,0
+207,A1l/Aal090.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\A1l\Aal090.jpg,clark nevus,0
+761,NML/Nml073.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NML\Nml073.jpg,melanoma (0.76 to 1.5 mm),1
+911,Ael/Ael465.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Ael\Ael465.jpg,reed or spitz nevus,0
+457,Fhl/Fhl092.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Fhl\Fhl092.jpg,clark nevus,0
+53,Adl/Adl325.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Adl\Adl325.jpg,blue nevus,0
+211,Ael/Ael477.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Ael\Ael477.jpg,clark nevus,0
+711,Fll/Fll045.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Fll\Fll045.jpg,melanoma (less than 0.76 mm),1
+811,Ael/Ael498.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Ael\Ael498.jpg,melanoma (more than 1.5 mm),1
+915,Gal/Gal191.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Gal\Gal191.jpg,reed or spitz nevus,0
+254,A3l/Acl259.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\A3l\Acl259.jpg,clark nevus,0
+321,FBL/Fbl002.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\FBL\Fbl002.jpg,clark nevus,0
+769,Gal/Gal209.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Gal\Gal209.jpg,melanoma (0.76 to 1.5 mm),1
+219,A3l/Acl281.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\A3l\Acl281.jpg,clark nevus,0
+964,Gal/Gal134.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Gal\Gal134.jpg,seborrheic keratosis,0
+626,FDL/Fdl014.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\FDL\Fdl014.jpg,melanoma (in situ),1
+110,NDL/Ndl035.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NDL\Ndl035.jpg,clark nevus,0
+161,NLL/Nll094.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NLL\Nll094.jpg,clark nevus,0
+385,FEL/Fel070.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\FEL\Fel070.jpg,clark nevus,0
+822,Fil/Fil040.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Fil\Fil040.jpg,melanoma (more than 1.5 mm),1
+120,NGL/Ngl074.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NGL\Ngl074.jpg,clark nevus,0
+781,Gdl/Gdl012.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Gdl\Gdl012.jpg,melanoma (0.76 to 1.5 mm),1
+918,FAL/FAL070.JPG,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\FAL\FAL070.JPG,reed or spitz nevus,0
+443,Fhl/Fhl042.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Fhl\Fhl042.jpg,clark nevus,0
+298,Gal/Gal010.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Gal\Gal010.jpg,clark nevus,0
+843,Fhl/Fhl028.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Fhl\Fhl028.jpg,melanosis,0
+865,NCL/Ncl095.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NCL\Ncl095.jpg,reed or spitz nevus,0
+983,NEL/NEL055.JPG,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NEL\NEL055.JPG,vascular lesion,0
+631,Ggl/Ggl068.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Ggl\Ggl068.jpg,melanoma (in situ),1
+910,Ael/Ael407.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Ael\Ael407.jpg,reed or spitz nevus,0
+27,Ael/Ael502.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Ael\Ael502.jpg,basal cell carcinoma,1
+300,Gal/Gal025.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Gal\Gal025.jpg,clark nevus,0
+242,A2l/Abl171.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\A2l\Abl171.jpg,clark nevus,0
+401,FFL/Ffl066.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\FFL\Ffl066.jpg,clark nevus,0
+566,Fil/Fil064.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Fil\Fil064.jpg,lentigo,0
+556,Adl/Adl385.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Adl\Adl385.jpg,lentigo,0
+884,NGL/Ngl033.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NGL\Ngl033.jpg,reed or spitz nevus,0
+516,A2l/Abl189.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\A2l\Abl189.jpg,dermal nevus,0
+139,NIL/Nil048.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NIL\Nil048.jpg,clark nevus,0
+176,A2l/Abl101.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\A2l\Abl101.jpg,clark nevus,0
+36,Ggl/Ggl028.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Ggl\Ggl028.jpg,basal cell carcinoma,1
+325,FBL/FBL012.JPG,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\FBL\FBL012.JPG,clark nevus,0
+570,New/newl010.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\New\newl010.jpg,lentigo,0
+245,A2l/Abl179.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\A2l\Abl179.jpg,clark nevus,0
+350,Fll/Fll037.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Fll\Fll037.jpg,clark nevus,0
+708,FBL/Fbl082.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\FBL\Fbl082.jpg,melanoma (less than 0.76 mm),1
+621,FCL/Fcl040.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\FCL\Fcl040.jpg,melanoma (in situ),1
+475,NML/Nml047.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NML\Nml047.jpg,combined nevus,0
+649,NAL/Nal064.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NAL\Nal064.jpg,melanoma (less than 0.76 mm),1
+746,NBL/Nbl060.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NBL\Nbl060.jpg,melanoma (0.76 to 1.5 mm),1
+446,Fhl/Fhl070.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Fhl\Fhl070.jpg,clark nevus,0
+775,FCL/FCL084.JPG,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\FCL\FCL084.JPG,melanoma (0.76 to 1.5 mm),1
+798,NBL/Nbl044.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NBL\Nbl044.jpg,melanoma (more than 1.5 mm),1
+719,Gbl/Gbl009.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Gbl\Gbl009.jpg,melanoma (less than 0.76 mm),1
+2,NEL/Nel028.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NEL\Nel028.jpg,basal cell carcinoma,1
+361,FCL/Fcl034.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\FCL\Fcl034.jpg,clark nevus,0
+979,Fhl/Fhl048.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Fhl\Fhl048.jpg,seborrheic keratosis,0
+225,Ael/Ael448.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Ael\Ael448.jpg,clark nevus,0
+950,NFL/NFL028.JPG,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NFL\NFL028.JPG,seborrheic keratosis,0
+875,NDL/Ndl068.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NDL\Ndl068.jpg,reed or spitz nevus,0
+196,A1l/Aal044.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\A1l\Aal044.jpg,clark nevus,0
+238,A2l/Abl163.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\A2l\Abl163.jpg,clark nevus,0
+591,NAL/Nal052.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NAL\Nal052.jpg,melanoma (in situ),1
+439,Fhl/Fhl032.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Fhl\Fhl032.jpg,clark nevus,0
+381,FEL/Fel034.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\FEL\Fel034.jpg,clark nevus,0
+970,FDL/Fdl071.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\FDL\Fdl071.jpg,seborrheic keratosis,0
+580,NAL/Nal044.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NAL\Nal044.jpg,melanoma (in situ),1
+417,Ggl/Ggl062.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Ggl\Ggl062.jpg,clark nevus,0
+624,FCL/FCL074.JPG,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\FCL\FCL074.JPG,melanoma (in situ),1
+459,Fhl/Fhl096.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Fhl\Fhl096.jpg,clark nevus,0
+5,NEL/Nel037.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NEL\Nel037.jpg,basal cell carcinoma,1
+125,NHL/Nhl013.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NHL\Nhl013.jpg,clark nevus,0
+814,Gzl/gzl78.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Gzl\gzl78.jpg,melanoma (more than 1.5 mm),1
+1007,Fhl/Fhl058.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Fhl\Fhl058.jpg,vascular lesion,0
+675,NIL/Nil066.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NIL\Nil066.jpg,melanoma (less than 0.76 mm),1
+82,NCL/Ncl014.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NCL\Ncl014.jpg,clark nevus,0
+455,Fhl/Fhl088.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Fhl\Fhl088.jpg,clark nevus,0
+462,Fll/Fll142.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Fll\Fll142.jpg,clark nevus,0
+387,FEL/Fel082.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\FEL\Fel082.jpg,clark nevus,0
+997,NML/Nml041.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NML\Nml041.jpg,vascular lesion,0
+229,A1l/Aal012.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\A1l\Aal012.jpg,clark nevus,0
+210,A1l/Aal099bis.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\A1l\Aal099bis.jpg,clark nevus,0
+692,Ael/Ael504.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Ael\Ael504.jpg,melanoma (less than 0.76 mm),1
+620,FCL/Fcl022.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\FCL\Fcl022.jpg,melanoma (in situ),1
+194,Adl/Adl344.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Adl\Adl344.jpg,clark nevus,0
+336,FBL/Fbl056.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\FBL\Fbl056.jpg,clark nevus,0
+544,A1l/Aal030.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\A1l\Aal030.jpg,dermatofibroma,0
+22,NML/Nml104.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NML\Nml104.jpg,basal cell carcinoma,1
+247,A2l/Abl195.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\A2l\Abl195.jpg,clark nevus,0
+873,NDL/Ndl061.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NDL\Ndl061.jpg,reed or spitz nevus,0
+720,Gcl/Gcl094.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Gcl\Gcl094.jpg,melanoma (less than 0.76 mm),1
+558,Ael/Ael415.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\Ael\Ael415.jpg,lentigo,0
+122,NGL/Ngl092.jpg,C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images\NGL\Ngl092.jpg,clark nevus,0

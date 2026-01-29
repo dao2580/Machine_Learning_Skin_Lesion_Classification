@@ -1,0 +1,1012 @@
+case_num,diagnosis,derm,clinic,derm_exists,clinic_exists,both_exists
+1,basal cell carcinoma,NEL/Nel026.jpg,NEL/NEL025.JPG,True,True,True
+2,basal cell carcinoma,NEL/Nel028.jpg,NEL/NEL027.JPG,True,True,True
+3,basal cell carcinoma,NEL/Nel033.jpg,NEL/Nel032.jpg,True,True,True
+4,basal cell carcinoma,NEL/Nel035.jpg,NEL/NEL034.JPG,True,True,True
+5,basal cell carcinoma,NEL/Nel037.jpg,NEL/NEL036.JPG,True,True,True
+6,basal cell carcinoma,NEL/Nel039.jpg,NEL/Nel038.jpg,True,True,True
+7,basal cell carcinoma,NEL/Nel041.jpg,NEL/Nel040.jpg,True,True,True
+8,basal cell carcinoma,NEL/Nel085.jpg,NEL/Nel084.jpg,True,True,True
+9,basal cell carcinoma,NEL/Nel087.jpg,NEL/Nel086.jpg,True,True,True
+10,basal cell carcinoma,NEL/Nel089.jpg,NEL/NEL088.JPG,True,True,True
+11,basal cell carcinoma,NEL/Nel091.jpg,NEL/NEL090.JPG,True,True,True
+12,basal cell carcinoma,NEL/Nel092.jpg,NEL/NEL093.JPG,True,True,True
+13,basal cell carcinoma,NEL/Nel095.jpg,NEL/Nel094.jpg,True,True,True
+14,basal cell carcinoma,NEL/Nel097.jpg,NEL/NEL096.JPG,True,True,True
+15,basal cell carcinoma,NEL/Nel098.jpg,NEL/NEL099.JPG,True,True,True
+16,basal cell carcinoma,NEL/Nel100.jpg,NEL/Nel101.jpg,True,True,True
+17,basal cell carcinoma,NFL/Nfl068.jpg,NFL/Nfl067.jpg,True,True,True
+18,basal cell carcinoma,NGL/Ngl047.jpg,NGL/NGL046.JPG,True,True,True
+19,basal cell carcinoma,NHL/Nhl011.jpg,NHL/Nhl010.jpg,True,True,True
+20,basal cell carcinoma,NML/Nml098.jpg,NML/NML097.JPG,True,True,True
+21,basal cell carcinoma,NML/Nml102.jpg,NML/Nml101.jpg,True,True,True
+22,basal cell carcinoma,NML/Nml104.jpg,NML/Nml103.jpg,True,True,True
+23,basal cell carcinoma,NML/Nml106.jpg,NML/Nml105.jpg,True,True,True
+24,basal cell carcinoma,Adl/Adl379.jpg,Adl/Adl378.jpg,True,True,True
+25,basal cell carcinoma,Ael/Ael455.jpg,Ael/Ael454.jpg,True,True,True
+26,basal cell carcinoma,Ael/Ael469.jpg,Ael/Ael468.jpg,True,True,True
+27,basal cell carcinoma,Ael/Ael502.jpg,Ael/Ael501.jpg,True,True,True
+28,basal cell carcinoma,Ael/Ael505.jpg,Ael/Ael505bis.jpg,True,True,True
+29,basal cell carcinoma,Gzl/gzl02.jpg,Gzl/gzl01.jpg,True,True,True
+30,basal cell carcinoma,Gzl/gzl06.jpg,Gzl/gzl05.jpg,True,True,True
+31,basal cell carcinoma,Gzl/gzl38.jpg,Gzl/gzl37.jpg,True,True,True
+32,basal cell carcinoma,Gal/Gal098.jpg,Gal/Gal097.jpg,True,True,True
+33,basal cell carcinoma,FAL/Fal096.jpg,FAL/Fal095.jpg,True,True,True
+34,basal cell carcinoma,FCL/Fcl062.jpg,FCL/Fcl061.jpg,True,True,True
+35,basal cell carcinoma,FDL/Fdl070.jpg,FDL/Fdl069.jpg,True,True,True
+36,basal cell carcinoma,Ggl/Ggl028.jpg,Ggl/Ggl027.jpg,True,True,True
+37,basal cell carcinoma,Ggl/Ggl030.jpg,Ggl/Ggl029.jpg,True,True,True
+38,basal cell carcinoma,Ggl/Ggl082.jpg,Ggl/Ggl081.jpg,True,True,True
+39,basal cell carcinoma,Fgl/Fgl088.jpg,Fgl/Fgl080.jpg,True,True,True
+40,basal cell carcinoma,Fgl/Fgl053.jpg,Fgl/Fgl052.jpg,True,True,True
+41,basal cell carcinoma,Fhl/Fhl050.jpg,Fhl/Fhl049.jpg,True,True,True
+42,basal cell carcinoma,Fhl/Fhl052.jpg,Fhl/Fhl051.jpg,True,True,True
+43,blue nevus,NFL/Nfl040.jpg,NFL/Nfl039.jpg,True,True,True
+44,blue nevus,NFL/Nfl046.jpg,NFL/Nfl045.jpg,True,True,True
+45,blue nevus,NFL/Nfl048.jpg,NFL/Nfl047.jpg,True,True,True
+46,blue nevus,NFL/Nfl050.jpg,NFL/Nfl049.jpg,True,True,True
+47,blue nevus,NGL/Ngl072.jpg,NGL/Ngl071.jpg,True,True,True
+48,blue nevus,NGL/Ngl090.jpg,NGL/Ngl089.jpg,True,True,True
+49,blue nevus,NML/Nml043.jpg,NML/Nml042.jpg,True,True,True
+50,blue nevus,NML/Nml087.jpg,NML/Nml086.jpg,True,True,True
+51,blue nevus,NML/Nml089.jpg,NML/Nml088.jpg,True,True,True
+52,blue nevus,A1l/Aal068.jpg,A1l/Aal067.jpg,True,True,True
+53,blue nevus,Adl/Adl325.jpg,Adl/Adl324.jpg,True,True,True
+54,blue nevus,Ael/Ael442.jpg,Ael/Ael441.jpg,True,True,True
+55,blue nevus,Ael/Ael444.jpg,Ael/Ael443.jpg,True,True,True
+56,blue nevus,Ael/Ael446.jpg,Ael/Ael445.jpg,True,True,True
+57,blue nevus,Ael/Ael508.jpg,Ael/Ael507.jpg,True,True,True
+58,blue nevus,Ael/Ael510.jpg,Ael/Ael509.jpg,True,True,True
+59,blue nevus,Ael/Ael512.jpg,Ael/Ael511.jpg,True,True,True
+60,blue nevus,Gzl/gzl24.jpg,Gzl/gzl23.jpg,True,True,True
+61,blue nevus,Gzl/gzl88.jpg,Gzl/gzl87.jpg,True,True,True
+62,blue nevus,Gzl/gzl42.jpg,Gzl/gzl41.jpg,True,True,True
+63,blue nevus,FAL/Fal012.jpg,FAL/Fal010.jpg,True,True,True
+64,blue nevus,FBL/FBL032.JPG,FBL/FBL031.JPG,True,True,True
+65,blue nevus,FCL/Fcl088.jpg,FCL/FCL087.JPG,True,True,True
+66,blue nevus,FDL/FDL026.JPG,FDL/Fdl025.jpg,True,True,True
+67,blue nevus,Ggl/Ggl004.jpg,Ggl/Ggl003.jpg,True,True,True
+68,blue nevus,Ggl/Ggl006.jpg,Ggl/Ggl005.jpg,True,True,True
+69,blue nevus,Fgl/Fgl063.jpg,Fgl/Fgl062.jpg,True,True,True
+70,blue nevus,Fgl/Fgl090.jpg,Fgl/Fgl049.jpg,True,True,True
+71,clark nevus,NDL/Ndl005.jpg,NDL/Ndl006.jpg,True,True,True
+72,clark nevus,NBL/Nbl076.jpg,NBL/Nbl075.jpg,True,True,True
+73,clark nevus,NBL/Nbl081.jpg,NBL/Nbl082.jpg,True,True,True
+74,clark nevus,NBL/Nbl086.jpg,NBL/Nbl085.jpg,True,True,True
+75,clark nevus,NBL/Nbl095.jpg,NBL/Nbl096.jpg,True,True,True
+76,clark nevus,NBL/Nbl098.jpg,NBL/Nbl097.jpg,True,True,True
+77,clark nevus,NCL/Ncl004.jpg,NCL/Ncl003.jpg,True,True,True
+78,clark nevus,NCL/Ncl006.jpg,NCL/Ncl005.jpg,True,True,True
+79,clark nevus,NCL/Ncl008.jpg,NCL/Ncl007.jpg,True,True,True
+80,clark nevus,NCL/Ncl010.jpg,NCL/Ncl009.jpg,True,True,True
+81,clark nevus,NCL/Ncl012.jpg,NCL/Ncl011.jpg,True,True,True
+82,clark nevus,NCL/Ncl014.jpg,NCL/Ncl013.jpg,True,True,True
+83,clark nevus,NCL/Ncl022.jpg,NCL/Ncl021.jpg,True,True,True
+84,clark nevus,NCL/Ncl030.jpg,NCL/Ncl031.jpg,True,True,True
+85,clark nevus,NCL/Ncl035.jpg,NCL/Ncl036.jpg,True,True,True
+86,clark nevus,NCL/Ncl044.jpg,NCL/Ncl043.jpg,True,True,True
+87,clark nevus,NCL/Ncl048.jpg,NCL/Ncl047.jpg,True,True,True
+88,clark nevus,NCL/Ncl050.jpg,NCL/Ncl049.jpg,True,True,True
+89,clark nevus,NCL/Ncl051.jpg,NCL/Ncl052.jpg,True,True,True
+90,clark nevus,NCL/Ncl053.jpg,NCL/Ncl054.jpg,True,True,True
+91,clark nevus,NCL/Ncl056.jpg,NCL/Ncl055.jpg,True,True,True
+92,clark nevus,NCL/Ncl063.jpg,NCL/Ncl062.jpg,True,True,True
+93,clark nevus,NCL/Ncl064.jpg,NCL/Ncl065.jpg,True,True,True
+94,clark nevus,NCL/Ncl069.jpg,NCL/NCL070.JPG,True,True,True
+95,clark nevus,NCL/Ncl076.jpg,NCL/Ncl075.jpg,True,True,True
+96,clark nevus,NCL/Ncl079.jpg,NCL/Ncl080.jpg,True,True,True
+97,clark nevus,NCL/Ncl083.jpg,NCL/Ncl084.jpg,True,True,True
+98,clark nevus,NCL/Ncl085.jpg,NCL/Ncl086.jpg,True,True,True
+99,clark nevus,NDL/Ndl009.jpg,NDL/Ndl010.jpg,True,True,True
+100,clark nevus,NDL/Ndl012.jpg,NDL/Ndl011.jpg,True,True,True
+101,clark nevus,NDL/ndl013.jpg,NDL/ndl014.jpg,True,True,True
+102,clark nevus,NDL/Ndl018.jpg,NDL/Ndl017.jpg,True,True,True
+103,clark nevus,NDL/Ndl021.jpg,NDL/Ndl020.jpg,True,True,True
+104,clark nevus,NDL/Ndl022.jpg,NDL/Ndl023.jpg,True,True,True
+105,clark nevus,NDL/Ndl025.jpg,NDL/Ndl024.jpg,True,True,True
+106,clark nevus,NDL/Ndl027.jpg,NDL/Ndl026.jpg,True,True,True
+107,clark nevus,NDL/Ndl028.jpg,NDL/Ndl029.jpg,True,True,True
+108,clark nevus,NDL/Ndl031.jpg,NDL/Ndl030.jpg,True,True,True
+109,clark nevus,NDL/Ndl033.jpg,NDL/Ndl032.jpg,True,True,True
+110,clark nevus,NDL/Ndl035.jpg,NDL/NDL034.JPG,True,True,True
+111,clark nevus,NDL/Ndl037.jpg,NDL/Ndl036.jpg,True,True,True
+112,clark nevus,NDL/Ndl039.jpg,NDL/Ndl038.jpg,True,True,True
+113,clark nevus,NDL/Ndl040.jpg,NDL/Ndl041.jpg,True,True,True
+114,clark nevus,NFL/Nfl032.jpg,NFL/Nfl031.jpg,True,True,True
+115,clark nevus,NFL/Nfl052.jpg,NFL/NFL051.JPG,True,True,True
+116,clark nevus,NGL/Ngl023.jpg,NGL/Ngl022.jpg,True,True,True
+117,clark nevus,NGL/Ngl043.jpg,NGL/Ngl042.jpg,True,True,True
+118,clark nevus,NGL/Ngl049.jpg,NGL/NGL048.JPG,True,True,True
+119,clark nevus,NGL/Ngl053.jpg,NGL/Ngl052.jpg,True,True,True
+120,clark nevus,NGL/Ngl074.jpg,NGL/Ngl073.jpg,True,True,True
+121,clark nevus,NGL/Ngl076.jpg,NGL/Ngl075.jpg,True,True,True
+122,clark nevus,NGL/Ngl092.jpg,NGL/Ngl091.jpg,True,True,True
+123,clark nevus,NGL/Ngl094.jpg,NGL/Ngl093.jpg,True,True,True
+124,clark nevus,NGL/Ngl096.jpg,NGL/Ngl095.jpg,True,True,True
+125,clark nevus,NHL/Nhl013.jpg,NHL/Nhl012.jpg,True,True,True
+126,clark nevus,NHL/Nhl015.jpg,NHL/Nhl014.jpg,True,True,True
+127,clark nevus,NIL/Nil002.jpg,NIL/Nil001.jpg,True,True,True
+128,clark nevus,NIL/Nil006.jpg,NIL/Nil005.jpg,True,True,True
+129,clark nevus,NIL/Nil008.jpg,NIL/Nil007.jpg,True,True,True
+130,clark nevus,NIL/Nil010.jpg,NIL/Nil009.jpg,True,True,True
+131,clark nevus,NIL/Nil021.jpg,NIL/Nil020.jpg,True,True,True
+132,clark nevus,NIL/Nil025.jpg,NIL/Nil024.jpg,True,True,True
+133,clark nevus,NIL/Nil027.jpg,NIL/Nil026.jpg,True,True,True
+134,clark nevus,NIL/Nil033.jpg,NIL/Nil032.jpg,True,True,True
+135,clark nevus,NIL/Nil035.jpg,NIL/Nil034.jpg,True,True,True
+136,clark nevus,NIL/Nil037.jpg,NIL/Nil036.jpg,True,True,True
+137,clark nevus,NIL/Nil043.jpg,NIL/Nil042.jpg,True,True,True
+138,clark nevus,NIL/Nil045.jpg,NIL/Nil044.jpg,True,True,True
+139,clark nevus,NIL/Nil048.jpg,NIL/Nil047.jpg,True,True,True
+140,clark nevus,NIL/Nil052.jpg,NIL/Nil051.jpg,True,True,True
+141,clark nevus,NIL/Nil054.jpg,NIL/Nil053.jpg,True,True,True
+142,clark nevus,NIL/Nil056.jpg,NIL/NIL055.JPG,True,True,True
+143,clark nevus,NIL/Nil060.jpg,NIL/Nil059.jpg,True,True,True
+144,clark nevus,NLL/Nll016.jpg,NLL/Nll015.jpg,True,True,True
+145,clark nevus,NLL/Nll018.jpg,NLL/Nll017.jpg,True,True,True
+146,clark nevus,NLL/Nll020.jpg,NLL/Nll019.jpg,True,True,True
+147,clark nevus,NLL/nll022.jpg,NLL/Nll021.jpg,True,True,True
+148,clark nevus,NLL/nll026.jpg,NLL/Nll025.jpg,True,True,True
+149,clark nevus,NLL/Nll030.jpg,NLL/nll029.jpg,True,True,True
+150,clark nevus,NLL/nll032.jpg,NLL/nll031.jpg,True,True,True
+151,clark nevus,NLL/NLL034.JPG,NLL/nll033.jpg,True,True,True
+152,clark nevus,NLL/Nll042.jpg,NLL/Nll041.jpg,True,True,True
+153,clark nevus,NLL/Nll046.jpg,NLL/NLL045.JPG,True,True,True
+154,clark nevus,NLL/Nll060.jpg,NLL/Nll059.jpg,True,True,True
+155,clark nevus,NLL/Nll062.jpg,NLL/Nll061.jpg,True,True,True
+156,clark nevus,NLL/NLL067.JPG,NLL/NLL065.JPG,True,True,True
+157,clark nevus,NLL/Nll069.jpg,NLL/Nll068.jpg,True,True,True
+158,clark nevus,NLL/Nll072.jpg,NLL/Nll071.jpg,True,True,True
+159,clark nevus,NLL/Nll076.jpg,NLL/Nll075.jpg,True,True,True
+160,clark nevus,NLL/Nll084.jpg,NLL/Nll083.jpg,True,True,True
+161,clark nevus,NLL/Nll094.jpg,NLL/Nll093.jpg,True,True,True
+162,clark nevus,NLL/Nll098.jpg,NLL/Nll097.jpg,True,True,True
+163,clark nevus,NLL/Nll102.jpg,NLL/Nll101.jpg,True,True,True
+164,clark nevus,NLL/Nll104.jpg,NLL/Nll103.jpg,True,True,True
+165,clark nevus,NLL/Nll106.jpg,NLL/Nll105.jpg,True,True,True
+166,clark nevus,NML/Nml002.jpg,NML/NML001.JPG,True,True,True
+167,clark nevus,NML/Nml006.jpg,NML/NML005.JPG,True,True,True
+168,clark nevus,NML/Nml008.jpg,NML/Nml007.jpg,True,True,True
+169,clark nevus,NML/Nml014.jpg,NML/Nml013.jpg,True,True,True
+170,clark nevus,NML/Nml018.jpg,NML/NML017.jpg,True,True,True
+171,clark nevus,NML/Nml030.jpg,NML/Nml029.jpg,True,True,True
+172,clark nevus,NML/Nml034.jpg,NML/Nml033.jpg,True,True,True
+173,clark nevus,NML/Nml085.jpg,NML/Nml084.jpg,True,True,True
+174,clark nevus,Adl/Adl381.jpg,Adl/Adl380.jpg,True,True,True
+175,clark nevus,Adl/Adl387.jpg,Adl/Adl386.jpg,True,True,True
+176,clark nevus,A2l/Abl101.jpg,A2l/Abl100.jpg,True,True,True
+177,clark nevus,A2l/Abl108.jpg,A2l/Abl107.jpg,True,True,True
+178,clark nevus,A2l/Abl112.jpg,A2l/Abl111.jpg,True,True,True
+179,clark nevus,A2l/Abl116.jpg,A2l/Abl115.jpg,True,True,True
+180,clark nevus,A2l/Abl118.jpg,A2l/Abl117.jpg,True,True,True
+181,clark nevus,A2l/Abl121.jpg,A2l/Abl120.jpg,True,True,True
+182,clark nevus,A2l/Abl123.jpg,A2l/Abl122.jpg,True,True,True
+183,clark nevus,A2l/Abl127.jpg,A2l/Abl126.jpg,True,True,True
+184,clark nevus,A2l/Abl129.jpg,A2l/Abl128.jpg,True,True,True
+185,clark nevus,A3l/Acl201.jpg,A3l/Acl200.jpg,True,True,True
+186,clark nevus,A3l/Acl243.jpg,A3l/Acl242.jpg,True,True,True
+187,clark nevus,A3l/Acl245.jpg,A3l/Acl244.jpg,True,True,True
+188,clark nevus,A3l/Acl247.jpg,A3l/Acl246.jpg,True,True,True
+189,clark nevus,A3l/Acl249.jpg,A3l/Acl248.jpg,True,True,True
+190,clark nevus,A3l/Acl251.jpg,A3l/Acl250.jpg,True,True,True
+191,clark nevus,A3l/Acl253.jpg,A3l/Acl252.jpg,True,True,True
+192,clark nevus,A3l/Acl264.jpg,A3l/Acl265.jpg,True,True,True
+193,clark nevus,Adl/Adl333.jpg,Adl/Adl332.jpg,True,True,True
+194,clark nevus,Adl/Adl344.jpg,Adl/Adl343.jpg,True,True,True
+195,clark nevus,Adl/Adl375.jpg,Adl/Adl374.jpg,True,True,True
+196,clark nevus,A1l/Aal044.jpg,A1l/Aal043.jpg,True,True,True
+197,clark nevus,A1l/Aal046.jpg,A1l/Aal045.jpg,True,True,True
+198,clark nevus,A1l/Aal048.jpg,A1l/Aal047.jpg,True,True,True
+199,clark nevus,A1l/Aal052.jpg,A1l/Aal051.jpg,True,True,True
+200,clark nevus,A1l/Aal056.jpg,A1l/Aal055.jpg,True,True,True
+201,clark nevus,A1l/Aal062.jpg,A1l/Aal061.jpg,True,True,True
+202,clark nevus,A1l/Aal064.jpg,A1l/Aal063.jpg,True,True,True
+203,clark nevus,A1l/Aal066.jpg,A1l/Aal065.jpg,True,True,True
+204,clark nevus,A1l/Aal078.jpg,A1l/Aal077.jpg,True,True,True
+205,clark nevus,A1l/Aal086.jpg,A1l/Aal085.jpg,True,True,True
+206,clark nevus,A1l/Aal088.jpg,A1l/Aal087.jpg,True,True,True
+207,clark nevus,A1l/Aal090.jpg,A1l/Aal089.jpg,True,True,True
+208,clark nevus,A1l/Aal094.jpg,A1l/Aal093.jpg,True,True,True
+209,clark nevus,A1l/Aal096.jpg,A1l/Aal095.jpg,True,True,True
+210,clark nevus,A1l/Aal099bis.jpg,A1l/Aal099.jpg,True,True,True
+211,clark nevus,Ael/Ael477.jpg,Ael/Ael476.jpg,True,True,True
+212,clark nevus,A2l/Abl135.jpg,A2l/Abl134.jpg,True,True,True
+213,clark nevus,A2l/Abl137.jpg,A2l/Abl136.jpg,True,True,True
+214,clark nevus,A2l/Abl139.jpg,A2l/Abl138.jpg,True,True,True
+215,clark nevus,A2l/Abl141.jpg,A2l/Abl140.jpg,True,True,True
+216,clark nevus,A2l/Abl191.jpg,A2l/Abl190.jpg,True,True,True
+217,clark nevus,A3l/Acl219.jpg,A3l/Acl218.jpg,True,True,True
+218,clark nevus,A3l/Acl223.jpg,A3l/Acl222.jpg,True,True,True
+219,clark nevus,A3l/Acl281.jpg,A3l/Acl280.jpg,True,True,True
+220,clark nevus,A3l/Acl283.jpg,A3l/Acl282.jpg,True,True,True
+221,clark nevus,A3l/Acl287.jpg,A3l/Acl286.jpg,True,True,True
+222,clark nevus,Adl/Adl319.jpg,Adl/Adl318.jpg,True,True,True
+223,clark nevus,Adl/Adl391.jpg,Adl/Adl390.jpg,True,True,True
+224,clark nevus,Ael/Ael435.jpg,Ael/Ael434.jpg,True,True,True
+225,clark nevus,Ael/Ael448.jpg,Ael/Ael447.jpg,True,True,True
+226,clark nevus,Ael/Ael481.jpg,Ael/Ael480.jpg,True,True,True
+227,clark nevus,Adl/Adl362.jpg,Adl/Adl361.jpg,True,True,True
+228,clark nevus,A1l/Aal010.jpg,A1l/Aal009.jpg,True,True,True
+229,clark nevus,A1l/Aal012.jpg,A1l/Aal011.jpg,True,True,True
+230,clark nevus,A2l/Abl143.jpg,A2l/Abl142.jpg,True,True,True
+231,clark nevus,A2l/Abl145.jpg,A2l/Abl144.jpg,True,True,True
+232,clark nevus,A2l/Abl151.jpg,A2l/Abl150.jpg,True,True,True
+233,clark nevus,A2l/Abl153.jpg,A2l/Abl152.jpg,True,True,True
+234,clark nevus,A2l/Abl155.jpg,A2l/Abl154.jpg,True,True,True
+235,clark nevus,A2l/Abl147.jpg,A2l/Abl146.jpg,True,True,True
+236,clark nevus,A2l/Abl157.jpg,A2l/Abl156.jpg,True,True,True
+237,clark nevus,A2l/Abl161.jpg,A2l/Abl160.jpg,True,True,True
+238,clark nevus,A2l/Abl163.jpg,A2l/Abl162.jpg,True,True,True
+239,clark nevus,A2l/Abl165.jpg,A2l/Abl164.jpg,True,True,True
+240,clark nevus,A2l/Abl167.jpg,A2l/Abl166.jpg,True,True,True
+241,clark nevus,A2l/Abl168.jpg,A2l/Abl169.jpg,True,True,True
+242,clark nevus,A2l/Abl171.jpg,A2l/Abl170.jpg,True,True,True
+243,clark nevus,A2l/Abl175.jpg,A2l/Abl174.jpg,True,True,True
+244,clark nevus,A2l/Abl177.jpg,A2l/Abl176.jpg,True,True,True
+245,clark nevus,A2l/Abl179.jpg,A2l/Abl178.jpg,True,True,True
+246,clark nevus,A2l/Abl185.jpg,A2l/Abl184.jpg,True,True,True
+247,clark nevus,A2l/Abl195.jpg,A2l/Abl194.jpg,True,True,True
+248,clark nevus,A3l/Acl215.jpg,A3l/Acl214.jpg,True,True,True
+249,clark nevus,A3l/Acl217.jpg,A3l/Acl216.jpg,True,True,True
+250,clark nevus,A3l/Acl221.jpg,A3l/Acl220.jpg,True,True,True
+251,clark nevus,A3l/Acl235.jpg,A3l/Acl234.jpg,True,True,True
+252,clark nevus,A3l/Acl239.jpg,A3l/Acl238.jpg,True,True,True
+253,clark nevus,A3l/Acl241.jpg,A3l/Acl240.jpg,True,True,True
+254,clark nevus,A3l/Acl259.jpg,A3l/Acl258.jpg,True,True,True
+255,clark nevus,A3l/Acl271.jpg,A3l/Acl270.jpg,True,True,True
+256,clark nevus,A3l/Acl279.jpg,A3l/Acl278.jpg,True,True,True
+257,clark nevus,A3l/Acl299.jpg,A3l/Acl298.jpg,True,True,True
+258,clark nevus,A1l/Aal004.jpg,A1l/Aal003.jpg,True,True,True
+259,clark nevus,Adl/Adl311.jpg,Adl/Adl310.jpg,True,True,True
+260,clark nevus,Adl/Adl321.jpg,Adl/Adl320.jpg,True,True,True
+261,clark nevus,Adl/Adl329.jpg,Adl/Adl328.jpg,True,True,True
+262,clark nevus,Adl/Adl335.jpg,Adl/Adl334.jpg,True,True,True
+263,clark nevus,Adl/Adl340.jpg,Adl/Adl339.jpg,True,True,True
+264,clark nevus,Adl/Adl346.jpg,Adl/Adl345.jpg,True,True,True
+265,clark nevus,Adl/Adl348.jpg,Adl/Adl347.jpg,True,True,True
+266,clark nevus,Adl/Adl350.jpg,Adl/Adl349.jpg,True,True,True
+267,clark nevus,Adl/Adl356.jpg,Adl/Adl355.jpg,True,True,True
+268,clark nevus,Adl/Adl366.jpg,Adl/Adl365.jpg,True,True,True
+269,clark nevus,Adl/Adl371.jpg,Adl/Adl370.jpg,True,True,True
+270,clark nevus,Ael/Ael413.jpg,Ael/Ael412.jpg,True,True,True
+271,clark nevus,Ael/Ael419.jpg,Ael/Ael418.jpg,True,True,True
+272,clark nevus,Ael/Ael425.jpg,Ael/Ael424.jpg,True,True,True
+273,clark nevus,Ael/Ael431.jpg,Ael/Ael430.jpg,True,True,True
+274,clark nevus,Ael/Ael433.jpg,Ael/Ael432.jpg,True,True,True
+275,clark nevus,Ael/Ael452.jpg,Ael/Ael451.jpg,True,True,True
+276,clark nevus,Ael/Ael467.jpg,Ael/Ael466.jpg,True,True,True
+277,clark nevus,Ael/Ael471.jpg,Ael/Ael470.jpg,True,True,True
+278,clark nevus,A1l/Aal006.jpg,A1l/Aal005.jpg,True,True,True
+279,clark nevus,Ael/Ael517.jpg,Ael/Ael516.jpg,True,True,True
+280,clark nevus,Ael/Ael523.jpg,Ael/Ael522.jpg,True,True,True
+281,clark nevus,Ael/Ael525.jpg,Ael/Ael524.jpg,True,True,True
+282,clark nevus,A1l/Aal008.jpg,A1l/Aal007.jpg,True,True,True
+283,clark nevus,Gzl/gzl56.jpg,Gzl/gzl55.jpg,True,True,True
+284,clark nevus,Gzl/gzl08.jpg,Gzl/gzl07.jpg,True,True,True
+285,clark nevus,Gzl/gzl62.jpg,Gzl/gzl61.jpg,True,True,True
+286,clark nevus,Gzl/gzl66.jpg,Gzl/gzl65.jpg,True,True,True
+287,clark nevus,Gzl/gzl22.jpg,Gzl/gzl21.jpg,True,True,True
+288,clark nevus,Gzl/gzl70.jpg,Gzl/gzl69.jpg,True,True,True
+289,clark nevus,Gzl/gzl10.jpg,Gzl/gzl09.jpg,True,True,True
+290,clark nevus,Gzl/gzl80.jpg,Gzl/gzl79.jpg,True,True,True
+291,clark nevus,Gzl/gzl84.jpg,Gzl/gzl83.jpg,True,True,True
+292,clark nevus,Gzl/gzl86.jpg,Gzl/gzl85.jpg,True,True,True
+293,clark nevus,Gzl/gzl32.jpg,Gzl/gzl31.jpg,True,True,True
+294,clark nevus,Gzl/gzl34.jpg,Gzl/gzl33.jpg,True,True,True
+295,clark nevus,Gzl/gzl36.jpg,Gzl/gzl35.jpg,True,True,True
+296,clark nevus,Gzl/gzl54.jpg,Gzl/gzl53.jpg,True,True,True
+297,clark nevus,Gal/Gal232.jpg,Gal/Gal231.jpg,True,True,True
+298,clark nevus,Gal/Gal010.jpg,Gal/Gal009.jpg,True,True,True
+299,clark nevus,Gal/Gal016.jpg,Gal/Gal015.jpg,True,True,True
+300,clark nevus,Gal/Gal025.jpg,Gal/Gal024.jpg,True,True,True
+301,clark nevus,Gal/Gal045.jpg,Gal/Gal044.jpg,True,True,True
+302,clark nevus,Gal/Gal047.jpg,Gal/Gal046.jpg,True,True,True
+303,clark nevus,Gal/Gal049.jpg,Gal/Gal048.jpg,True,True,True
+304,clark nevus,Gal/Gal043.jpg,Gal/Gal042.jpg,True,True,True
+305,clark nevus,Gal/Gal006.jpg,Gal/Gal005.jpg,True,True,True
+306,clark nevus,Gal/Gal058.jpg,Gal/Gal057.jpg,True,True,True
+307,clark nevus,Gal/Gal230.jpg,Gal/Gal229.jpg,True,True,True
+308,clark nevus,Gal/Gal152.jpg,Gal/Gal151.jpg,True,True,True
+309,clark nevus,FAL/Fal020.jpg,FAL/Fal019.jpg,True,True,True
+310,clark nevus,FAL/Fal024.jpg,FAL/Fal023.jpg,True,True,True
+311,clark nevus,FAL/FAL036.JPG,FAL/Fal035.jpg,True,True,True
+312,clark nevus,FAL/FAL038.JPG,FAL/Fal037.jpg,True,True,True
+313,clark nevus,FAL/FAL042.JPG,FAL/Fal041.jpg,True,True,True
+314,clark nevus,FAL/FAL044.JPG,FAL/Fal043.jpg,True,True,True
+315,clark nevus,FAL/Fal050.jpg,FAL/Fal049.jpg,True,True,True
+316,clark nevus,FAL/FAL054.JPG,FAL/Fal053.jpg,True,True,True
+317,clark nevus,FAL/Fal064.jpg,FAL/Fal063.jpg,True,True,True
+318,clark nevus,FAL/Fal072.jpg,FAL/Fal071.jpg,True,True,True
+319,clark nevus,FAL/Fal090.jpg,FAL/Fal089.jpg,True,True,True
+320,clark nevus,FAL/Fal100.jpg,FAL/Fal099.jpg,True,True,True
+321,clark nevus,FBL/Fbl002.jpg,FBL/Fbl001.jpg,True,True,True
+322,clark nevus,FBL/Fbl004.jpg,FBL/FBL003.JPG,True,True,True
+323,clark nevus,FBL/Fbl006.jpg,FBL/Fbl005.jpg,True,True,True
+324,clark nevus,FBL/Fbl010.jpg,FBL/FBL009.JPG,True,True,True
+325,clark nevus,FBL/FBL012.JPG,FBL/Fbl011.jpg,True,True,True
+326,clark nevus,Fll/Fll019.jpg,Fll/Fll018.jpg,True,True,True
+327,clark nevus,Fll/Fll021.jpg,Fll/Fll020.jpg,True,True,True
+328,clark nevus,FBL/Fbl022.jpg,FBL/Fbl021.jpg,True,True,True
+329,clark nevus,FBL/Fbl024.jpg,FBL/Fbl023.jpg,True,True,True
+330,clark nevus,Fll/Fll023.jpg,Fll/Fll022.jpg,True,True,True
+331,clark nevus,FBL/Fbl036.jpg,FBL/Fbl035.jpg,True,True,True
+332,clark nevus,FBL/Fbl038.jpg,FBL/Fbl037.jpg,True,True,True
+333,clark nevus,FBL/Fbl044.jpg,FBL/FBL043.JPG,True,True,True
+334,clark nevus,FBL/Fbl048.jpg,FBL/FBL047.JPG,True,True,True
+335,clark nevus,FBL/Fbl054.jpg,FBL/Fbl053.jpg,True,True,True
+336,clark nevus,FBL/Fbl056.jpg,FBL/Fbl055.jpg,True,True,True
+337,clark nevus,FBL/FBL062.JPG,FBL/FBL061.JPG,True,True,True
+338,clark nevus,FBL/Fbl064.jpg,FBL/Fbl063.jpg,True,True,True
+339,clark nevus,FBL/Fbl068.jpg,FBL/Fbl067.jpg,True,True,True
+340,clark nevus,FBL/Fbl072.jpg,FBL/FBL071.JPG,True,True,True
+341,clark nevus,FBL/Fbl074.jpg,FBL/Fbl073.jpg,True,True,True
+342,clark nevus,FBL/Fbl076.jpg,FBL/Fbl075.jpg,True,True,True
+343,clark nevus,FBL/Fbl080.jpg,FBL/Fbl079.jpg,True,True,True
+344,clark nevus,FBL/Fbl088.jpg,FBL/Fbl087.jpg,True,True,True
+345,clark nevus,FBL/Fbl090.jpg,FBL/Fbl089.jpg,True,True,True
+346,clark nevus,FBL/Fbl092.jpg,FBL/Fbl091.jpg,True,True,True
+347,clark nevus,FBL/Fbl094.jpg,FBL/Fbl093.jpg,True,True,True
+348,clark nevus,FBL/Fbl098.jpg,FBL/Fbl097.jpg,True,True,True
+349,clark nevus,Fll/Fll035.jpg,Fll/Fll034.jpg,True,True,True
+350,clark nevus,Fll/Fll037.jpg,Fll/Fll036.jpg,True,True,True
+351,clark nevus,Fll/Fll039.jpg,Fll/Fll038.jpg,True,True,True
+352,clark nevus,FCL/Fcl010.jpg,FCL/Fcl009.jpg,True,True,True
+353,clark nevus,FCL/Fcl012.jpg,FCL/FCL011.JPG,True,True,True
+354,clark nevus,FCL/Fcl014.jpg,FCL/Fcl013.jpg,True,True,True
+355,clark nevus,FCL/FCL018.JPG,FCL/FCL017.JPG,True,True,True
+356,clark nevus,Fll/Fll041.jpg,Fll/Fll040.jpg,True,True,True
+357,clark nevus,FCL/Fcl024.jpg,FCL/FCL023.JPG,True,True,True
+358,clark nevus,FCL/Fcl028.jpg,FCL/Fcl027.jpg,True,True,True
+359,clark nevus,FCL/Fcl030.jpg,FCL/Fcl029.jpg,True,True,True
+360,clark nevus,FCL/Fcl032.jpg,FCL/FCL031.JPG,True,True,True
+361,clark nevus,FCL/Fcl034.jpg,FCL/Fcl033.jpg,True,True,True
+362,clark nevus,FCL/Fcl036.jpg,FCL/Fcl035.jpg,True,True,True
+363,clark nevus,FCL/Fcl038.jpg,FCL/FCL037.JPG,True,True,True
+364,clark nevus,Fll/Fll043.jpg,Fll/Fll042.jpg,True,True,True
+365,clark nevus,FCL/Fcl048.jpg,FCL/FCL047.JPG,True,True,True
+366,clark nevus,FCL/Fcl050.jpg,FCL/Fcl049.jpg,True,True,True
+367,clark nevus,FCL/FCL052.JPG,FCL/Fcl051.jpg,True,True,True
+368,clark nevus,FCL/FCL066.JPG,FCL/Fcl065.jpg,True,True,True
+369,clark nevus,FCL/Fcl070.jpg,FCL/FCL069.JPG,True,True,True
+370,clark nevus,FCL/Fcl076.jpg,FCL/FCL075.JPG,True,True,True
+371,clark nevus,FCL/Fcl080.jpg,FCL/Fcl079.jpg,True,True,True
+372,clark nevus,FCL/Fcl090.jpg,FCL/FCL089.JPG,True,True,True
+373,clark nevus,FCL/Fcl094.jpg,FCL/FCL093.JPG,True,True,True
+374,clark nevus,FCL/Fcl096.jpg,FCL/Fcl095.jpg,True,True,True
+375,clark nevus,FCL/Fcl098.jpg,FCL/Fcl097.jpg,True,True,True
+376,clark nevus,FEL/Fel002.jpg,FEL/FEL001.JPG,True,True,True
+377,clark nevus,FEL/Fel016.jpg,FEL/Fel015.jpg,True,True,True
+378,clark nevus,FEL/Fel018.jpg,FEL/Fel017.jpg,True,True,True
+379,clark nevus,FEL/Fel024.jpg,FEL/Fel023.jpg,True,True,True
+380,clark nevus,FEL/Fel030.jpg,FEL/Fel029.jpg,True,True,True
+381,clark nevus,FEL/Fel034.jpg,FEL/Fel033.jpg,True,True,True
+382,clark nevus,FEL/Fel052.jpg,FEL/Fel051.jpg,True,True,True
+383,clark nevus,FEL/Fel064.jpg,FEL/Fel063.jpg,True,True,True
+384,clark nevus,FEL/Fel068.jpg,FEL/Fel067.jpg,True,True,True
+385,clark nevus,FEL/Fel070.jpg,FEL/Fel069.jpg,True,True,True
+386,clark nevus,FEL/Fel072.jpg,FEL/Fel071.jpg,True,True,True
+387,clark nevus,FEL/Fel082.jpg,FEL/Fel081.jpg,True,True,True
+388,clark nevus,FEL/Fel084.jpg,FEL/Fel083.jpg,True,True,True
+389,clark nevus,FEL/Fel086.jpg,FEL/Fel085.jpg,True,True,True
+390,clark nevus,FEL/Fel088.jpg,FEL/Fel087.jpg,True,True,True
+391,clark nevus,FEL/Fel096.jpg,FEL/Fel095.jpg,True,True,True
+392,clark nevus,FEL/Fel100.jpg,FEL/Fel099.jpg,True,True,True
+393,clark nevus,FFL/FFL002.JPG,FFL/Ffl001.jpg,True,True,True
+394,clark nevus,FFL/FFL004.JPG,FFL/Ffl003.jpg,True,True,True
+395,clark nevus,FFL/FFL006.JPG,FFL/Ffl005.jpg,True,True,True
+396,clark nevus,FFL/FFL008.JPG,FFL/Ffl007.jpg,True,True,True
+397,clark nevus,FFL/Ffl010.jpg,FFL/Ffl009.jpg,True,True,True
+398,clark nevus,FFL/Ffl014.jpg,FFL/Ffl013.jpg,True,True,True
+399,clark nevus,FFL/Ffl016.jpg,FFL/Ffl015.jpg,True,True,True
+400,clark nevus,FFL/FFL032.JPG,FFL/Ffl031.jpg,True,True,True
+401,clark nevus,FFL/Ffl066.jpg,FFL/Ffl065.jpg,True,True,True
+402,clark nevus,FFL/Ffl078.jpg,FFL/Ffl077.jpg,True,True,True
+403,clark nevus,FFL/Ffl082.jpg,FFL/Ffl081.jpg,True,True,True
+404,clark nevus,FFL/Ffl100.jpg,FFL/Ffl099.jpg,True,True,True
+405,clark nevus,FDL/Fdl002.jpg,FDL/Fdl001.jpg,True,True,True
+406,clark nevus,FDL/Fdl020.jpg,FDL/Fdl019.jpg,True,True,True
+407,clark nevus,Fll/Fll065.jpg,Fll/Fll064.jpg,True,True,True
+408,clark nevus,FDL/Fdl028.jpg,FDL/Fdl027.jpg,True,True,True
+409,clark nevus,FDL/Fdl030.jpg,FDL/Fdl029.jpg,True,True,True
+410,clark nevus,FDL/Fdl054.jpg,FDL/Fdl053.jpg,True,True,True
+411,clark nevus,Fll/Fll083.jpg,Fll/Fll082.jpg,True,True,True
+412,clark nevus,Fgl/Fgl002.jpg,Fgl/Fgl001.jpg,True,True,True
+413,clark nevus,Gcl/Gcl073.jpg,Gcl/Gcl072.jpg,True,True,True
+414,clark nevus,Ggl/Ggl024.jpg,Ggl/Ggl023.jpg,True,True,True
+415,clark nevus,Ggl/Ggl052.jpg,Ggl/Ggl051.jpg,True,True,True
+416,clark nevus,Ggl/Ggl060.jpg,Ggl/Ggl059.jpg,True,True,True
+417,clark nevus,Ggl/Ggl062.jpg,Ggl/Ggl061.jpg,True,True,True
+418,clark nevus,Ggl/Ggl034.jpg,Ggl/Ggl033.jpg,True,True,True
+419,clark nevus,Ggl/Ggl074.jpg,Ggl/Ggl073.jpg,True,True,True
+420,clark nevus,Ggl/Ggl076.jpg,Ggl/Ggl075.jpg,True,True,True
+421,clark nevus,Ggl/Ggl078.jpg,Ggl/Ggl077.jpg,True,True,True
+422,clark nevus,Ggl/Ggl088.jpg,Ggl/Ggl087.jpg,True,True,True
+423,clark nevus,Fgl/Fgl036.jpg,Fgl/Fgl003.jpg,True,True,True
+424,clark nevus,Fgl/Fgl008.jpg,Fgl/Fgl009.jpg,True,True,True
+425,clark nevus,Fgl/Fgl010.jpg,Fgl/Fgl022.jpg,True,True,True
+426,clark nevus,Fgl/Fgl012.jpg,Fgl/Fgl011.jpg,True,True,True
+427,clark nevus,Fgl/Fgl014.jpg,Fgl/Fgl013.jpg,True,True,True
+428,clark nevus,Fll/Fll087.jpg,Fll/Fll086.jpg,True,True,True
+429,clark nevus,Fgl/Fgl005.jpg,Fgl/Fgl040.jpg,True,True,True
+430,clark nevus,Fll/Fll091.jpg,Fll/Fll090.jpg,True,True,True
+431,clark nevus,Fgl/Fgl042.jpg,Fgl/Fgl041.jpg,True,True,True
+432,clark nevus,Fgl/Fgl047.jpg,Fgl/Fgl046.jpg,True,True,True
+433,clark nevus,Fgl/Fgl051.jpg,Fgl/Fgl050.jpg,True,True,True
+434,clark nevus,Fgl/Fgl055.jpg,Fgl/Fgl054.jpg,True,True,True
+435,clark nevus,Fgl/Fgl068.jpg,Fgl/Fgl069.jpg,True,True,True
+436,clark nevus,Fgl/Fgl072.jpg,Fgl/Fgl071.jpg,True,True,True
+437,clark nevus,Fgl/Fgl078.jpg,Fgl/Fgl077.jpg,True,True,True
+438,clark nevus,Fhl/Fhl030.jpg,Fhl/Fhl029.jpg,True,True,True
+439,clark nevus,Fhl/Fhl032.jpg,Fhl/Fhl031.jpg,True,True,True
+440,clark nevus,Fhl/Fhl034.jpg,Fhl/Fhl033.jpg,True,True,True
+441,clark nevus,Fhl/Fhl038.jpg,Fhl/Fhl037.jpg,True,True,True
+442,clark nevus,Fhl/Fhl040.jpg,Fhl/Fhl039.jpg,True,True,True
+443,clark nevus,Fhl/Fhl042.jpg,Fhl/Fhl041.jpg,True,True,True
+444,clark nevus,Fhl/Fhl064.jpg,Fhl/Fhl063.jpg,True,True,True
+445,clark nevus,Fhl/Fhl066.jpg,Fhl/Fhl065.jpg,True,True,True
+446,clark nevus,Fhl/Fhl070.jpg,Fhl/Fhl069.jpg,True,True,True
+447,clark nevus,Fhl/Fhl072.jpg,Fhl/Fhl071.jpg,True,True,True
+448,clark nevus,Fhl/Fhl074.jpg,Fhl/Fhl073.jpg,True,True,True
+449,clark nevus,Fhl/Fhl076.jpg,Fhl/Fhl075.jpg,True,True,True
+450,clark nevus,Fhl/Fhl078.jpg,Fhl/Fhl077.jpg,True,True,True
+451,clark nevus,Fhl/Fhl080.jpg,Fhl/Fhl079.jpg,True,True,True
+452,clark nevus,Fhl/Fhl082.jpg,Fhl/Fhl081.jpg,True,True,True
+453,clark nevus,Fhl/Fhl084.jpg,Fhl/Fhl083.jpg,True,True,True
+454,clark nevus,Fhl/Fhl086.jpg,Fhl/Fhl085.jpg,True,True,True
+455,clark nevus,Fhl/Fhl088.jpg,Fhl/Fhl087.jpg,True,True,True
+456,clark nevus,Fhl/Fhl090.jpg,Fhl/Fhl089.jpg,True,True,True
+457,clark nevus,Fhl/Fhl092.jpg,Fhl/Fhl091.jpg,True,True,True
+458,clark nevus,Fhl/Fhl094.jpg,Fhl/Fhl093.jpg,True,True,True
+459,clark nevus,Fhl/Fhl096.jpg,Fhl/Fhl095.jpg,True,True,True
+460,clark nevus,Fhl/Fhl098.jpg,Fhl/Fhl097.jpg,True,True,True
+461,clark nevus,Fhl/Fhl100.jpg,Fhl/Fhl099.jpg,True,True,True
+462,clark nevus,Fll/Fll142.jpg,Fll/Fll141.jpg,True,True,True
+463,clark nevus,Fil/Fil062.jpg,Fil/Fil061.jpg,True,True,True
+464,clark nevus,Fml/Fml010.jpg,Fml/Fml009.jpg,True,True,True
+465,clark nevus,Fml/Fml020.jpg,Fml/Fml019.jpg,True,True,True
+466,clark nevus,Fil/Fil088.jpg,Fil/Fil087.jpg,True,True,True
+467,clark nevus,Fil/Fil094.jpg,Fil/Fil093.jpg,True,True,True
+468,clark nevus,NML/Nml067.jpg,NML/Nml066.jpg,True,True,True
+469,clark nevus,NLL/Nll024.jpg,NLL/Nll023.jpg,True,True,True
+470,combined nevus,NEL/Nel012.jpg,NEL/Nel013.jpg,True,True,True
+471,combined nevus,NFL/Nfl034.jpg,NFL/Nfl033.jpg,True,True,True
+472,combined nevus,NGL/Ngl086.jpg,NGL/Ngl085.jpg,True,True,True
+473,combined nevus,NGL/Ngl098.jpg,NGL/Ngl097.jpg,True,True,True
+474,combined nevus,NML/Nml045.jpg,NML/Nml044.jpg,True,True,True
+475,combined nevus,NML/Nml047.jpg,NML/Nml046.jpg,True,True,True
+476,combined nevus,A3l/Acl285.jpg,A3l/Acl284.jpg,True,True,True
+477,combined nevus,Gal/Gal216.jpg,Gal/Gal215.jpg,True,True,True
+478,combined nevus,Gal/Gal218.jpg,Gal/Gal217.jpg,True,True,True
+479,combined nevus,FAL/FAL022.JPG,FAL/Fal021.jpg,True,True,True
+480,combined nevus,FDL/Fdl062.jpg,FDL/Fdl061.jpg,True,True,True
+481,combined nevus,Gdl/Gdl100.jpg,Gdl/Gdl099.jpg,True,True,True
+482,combined nevus,Ggl/Ggl090.jpg,Ggl/Ggl089.jpg,True,True,True
+483,congenital nevus,NCL/Ncl027.jpg,NCL/Ncl026.jpg,True,True,True
+484,congenital nevus,NCL/Ncl071.jpg,NCL/Ncl072.jpg,True,True,True
+485,congenital nevus,NCL/Ncl100.jpg,NCL/Ncl099.jpg,True,True,True
+486,congenital nevus,NEL/Nel008.jpg,NEL/NEL009.JPG,True,True,True
+487,congenital nevus,NEL/Nel010.jpg,NEL/NEL011.JPG,True,True,True
+488,congenital nevus,NFL/Nfl036.jpg,NFL/Nfl035.jpg,True,True,True
+489,congenital nevus,NML/Nml039.jpg,NML/Nml038.jpg,True,True,True
+490,congenital nevus,A2l/Abl193.jpg,A2l/Abl192.jpg,True,True,True
+491,congenital nevus,Adl/Adl377.jpg,Adl/Adl376.jpg,True,True,True
+492,congenital nevus,Ael/Ael475.jpg,Ael/Ael474.jpg,True,True,True
+493,congenital nevus,A2l/Abl183.jpg,A2l/Abl182.jpg,True,True,True
+494,congenital nevus,Gal/Gal062.jpg,Gal/Gal061.jpg,True,True,True
+495,congenital nevus,FFL/Ffl062.jpg,FFL/Ffl061.jpg,True,True,True
+496,congenital nevus,FFL/Ffl096.jpg,FFL/Ffl095.jpg,True,True,True
+497,congenital nevus,FDL/FDL016.JPG,FDL/Fdl015.jpg,True,True,True
+498,congenital nevus,FDL/FDL022.JPG,FDL/Fdl021.jpg,True,True,True
+499,congenital nevus,Ggl/Ggl002.jpg,Ggl/Ggl001.jpg,True,True,True
+500,dermal nevus,NBL/Nbl080.jpg,NBL/Nbl079.jpg,True,True,True
+501,dermal nevus,NEL/Nel005.jpg,NEL/Nel006.jpg,True,True,True
+502,dermal nevus,NFL/Nfl042.jpg,NFL/Nfl041.jpg,True,True,True
+503,dermal nevus,NFL/Nfl044.jpg,NFL/Nfl043.jpg,True,True,True
+504,dermal nevus,NLL/Nll038.jpg,NLL/Nll037.jpg,True,True,True
+505,dermal nevus,NLL/Nll040.jpg,NLL/Nll039.jpg,True,True,True
+506,dermal nevus,NLL/Nll048.jpg,NLL/NLL047.JPG,True,True,True
+507,dermal nevus,NLL/Nll050.jpg,NLL/Nll049.jpg,True,True,True
+508,dermal nevus,NLL/NLL052.JPG,NLL/Nll051.jpg,True,True,True
+509,dermal nevus,NLL/Nll056.jpg,NLL/Nll055.jpg,True,True,True
+510,dermal nevus,NLL/Nll058.jpg,NLL/Nll057.jpg,True,True,True
+511,dermal nevus,NLL/Nll088.jpg,NLL/Nll087.jpg,True,True,True
+512,dermal nevus,NML/NML032.JPG,NML/Nml031.jpg,True,True,True
+513,dermal nevus,NML/Nml051.jpg,NML/Nml050.jpg,True,True,True
+514,dermal nevus,NML/Nml063.jpg,NML/Nml062.jpg,True,True,True
+515,dermal nevus,NML/Nml065.jpg,NML/Nml064.jpg,True,True,True
+516,dermal nevus,A2l/Abl189.jpg,A2l/Abl188.jpg,True,True,True
+517,dermal nevus,A3l/Acl203.jpg,A3l/Acl202.jpg,True,True,True
+518,dermal nevus,A3l/Acl263.jpg,A3l/Acl262.jpg,True,True,True
+519,dermal nevus,Adl/Adl331.jpg,Adl/Adl330.jpg,True,True,True
+520,dermal nevus,Adl/Adl337bis.jpg,Adl/Adl337.jpg,True,True,True
+521,dermal nevus,Ael/Ael521.jpg,Ael/Ael520.jpg,True,True,True
+522,dermal nevus,Gzl/gzl68.jpg,Gzl/gzl67.jpg,True,True,True
+523,dermal nevus,Gzl/gzl52.jpg,Gzl/gzl51.jpg,True,True,True
+524,dermal nevus,Gal/Gal033.jpg,Gal/Gal032.jpg,True,True,True
+525,dermal nevus,FBL/Fbl030.jpg,FBL/Fbl029.jpg,True,True,True
+526,dermal nevus,FFL/Ffl042.jpg,FFL/Ffl041.jpg,True,True,True
+527,dermal nevus,Ggl/Ggl008.jpg,Ggl/Ggl007.jpg,True,True,True
+528,dermal nevus,Ggl/Ggl042.jpg,Ggl/Ggl041.jpg,True,True,True
+529,dermal nevus,Ggl/Ggl044.jpg,Ggl/Ggl043.jpg,True,True,True
+530,dermal nevus,Fgl/Fgl035.jpg,Fgl/Fgl007.jpg,True,True,True
+531,dermal nevus,Fgl/Fgl020.jpg,Fgl/Fgl019.jpg,True,True,True
+532,dermal nevus,Fll/Fll089.jpg,Fll/Fll088.jpg,True,True,True
+533,dermatofibroma,NFL/Nfl004.jpg,NFL/Nfl003.jpg,True,True,True
+534,dermatofibroma,A1l/Aal014.jpg,A1l/Aal013.jpg,True,True,True
+535,dermatofibroma,A1l/Aal018.jpg,A1l/Aal017.jpg,True,True,True
+536,dermatofibroma,A1l/Aal020.jpg,A1l/Aal019.jpg,True,True,True
+537,dermatofibroma,A2l/Abl197.jpg,A2l/Abl196.jpg,True,True,True
+538,dermatofibroma,A3l/Acl209.jpg,A3l/Acl208.jpg,True,True,True
+539,dermatofibroma,A3l/Acl211.jpg,A3l/Acl210.jpg,True,True,True
+540,dermatofibroma,A1l/Aal024.jpg,A1l/Aal023.jpg,True,True,True
+541,dermatofibroma,A3l/Acl231.jpg,A3l/Acl230.jpg,True,True,True
+542,dermatofibroma,A3l/Acl233.jpg,A3l/Acl232.jpg,True,True,True
+543,dermatofibroma,A1l/Aal028.jpg,A1l/Aal027.jpg,True,True,True
+544,dermatofibroma,A1l/Aal030.jpg,A1l/Aal029.jpg,True,True,True
+545,dermatofibroma,A1l/Aal038.jpg,A1l/Aal037.jpg,True,True,True
+546,dermatofibroma,Adl/Adl373.jpg,Adl/Adl372.jpg,True,True,True
+547,dermatofibroma,Ael/Ael527.jpg,Ael/Ael526.jpg,True,True,True
+548,dermatofibroma,Gal/Gal226.jpg,Gal/Gal225.jpg,True,True,True
+549,dermatofibroma,Ggl/Ggl048.jpg,Ggl/Ggl047.jpg,True,True,True
+550,dermatofibroma,Ggl/Ggl056.jpg,Ggl/Ggl055.jpg,True,True,True
+551,dermatofibroma,Ggl/Ggl084.jpg,Ggl/Ggl083.jpg,True,True,True
+552,dermatofibroma,Fhl/Fhl044.jpg,Fhl/Fhl043.jpg,True,True,True
+553,lentigo,NDL/Ndl089.jpg,NDL/Ndl088.jpg,True,True,True
+554,lentigo,NDL/Ndl100.jpg,NDL/Ndl099.jpg,True,True,True
+555,lentigo,Adl/Adl383.jpg,Adl/Adl382.jpg,True,True,True
+556,lentigo,Adl/Adl385.jpg,Adl/Adl384.jpg,True,True,True
+557,lentigo,Adl/Adl387bis.jpg,Adl/Adl386bis.jpg,True,True,True
+558,lentigo,Ael/Ael415.jpg,Ael/Ael414.jpg,True,True,True
+559,lentigo,Gzl/gzl60.jpg,Gzl/gzl59.jpg,True,True,True
+560,lentigo,Gzl/gzl48.jpg,Gzl/gzl47.jpg,True,True,True
+561,lentigo,Gal/Gal169.jpg,Gal/Gal168.jpg,True,True,True
+562,lentigo,Gal/Gal171.jpg,Gal/Gal170.jpg,True,True,True
+563,lentigo,Ggl/Ggl070.jpg,Ggl/Ggl069.jpg,True,True,True
+564,lentigo,Ggl/Ggl072.jpg,Ggl/Ggl071.jpg,True,True,True
+565,lentigo,Fhl/Fhl018.jpg,Fhl/Fhl018.jpg,True,True,True
+566,lentigo,Fil/Fil064.jpg,Fil/Fil063.jpg,True,True,True
+567,lentigo,Fml/Fml026.jpg,Fml/Fml025.jpg,True,True,True
+568,lentigo,New/newl006.jpg,New/newl005.jpg,True,True,True
+569,lentigo,New/newl008.jpg,New/newl007.jpg,True,True,True
+570,lentigo,New/newl010.jpg,New/newl009.jpg,True,True,True
+571,lentigo,New/newl012.jpg,New/newl011.jpg,True,True,True
+572,lentigo,New/newl018.jpg,New/newl017.jpg,True,True,True
+573,lentigo,New/newl020.jpg,New/newl019.jpg,True,True,True
+574,lentigo,New/newl022.jpg,New/newl021.jpg,True,True,True
+575,lentigo,New/newl024.jpg,New/newl023.jpg,True,True,True
+576,lentigo,New/newl026.jpg,New/newl025.jpg,True,True,True
+577,melanoma (in situ),NAL/Nal020.jpg,NAL/Nal019.jpg,True,True,True
+578,melanoma (in situ),NAL/Nal022.jpg,NAL/Nal021.jpg,True,True,True
+579,melanoma (in situ),NAL/Nal037.jpg,NAL/Nal039.jpg,True,True,True
+580,melanoma (in situ),NAL/Nal044.jpg,NAL/Nal045.jpg,True,True,True
+581,melanoma (in situ),NAL/Nal047.jpg,NAL/Nal046.jpg,True,True,True
+582,melanoma (in situ),NAL/Nal066.jpg,NAL/Nal067.jpg,True,True,True
+583,melanoma (in situ),NAL/Nal073.jpg,NAL/Nal074.jpg,True,True,True
+584,melanoma (in situ),NAL/Nal075.jpg,NAL/Nal076.jpg,True,True,True
+585,melanoma (in situ),NAL/Nal077.jpg,NAL/Nal078.jpg,True,True,True
+586,melanoma (in situ),NAL/Nal080.jpg,NAL/Nal079.jpg,True,True,True
+587,melanoma (in situ),NAL/Nal082.jpg,NAL/Nal081.jpg,True,True,True
+588,melanoma (in situ),NAL/Nal084.jpg,NAL/Nal083.jpg,True,True,True
+589,melanoma (in situ),NAL/Nal088.jpg,NAL/Nal087.jpg,True,True,True
+590,melanoma (in situ),NAL/Nal090.jpg,NAL/Nal089.jpg,True,True,True
+591,melanoma (in situ),NAL/Nal052.jpg,NAL/Nal051.jpg,True,True,True
+592,melanoma (in situ),NAL/Nal099.jpg,NAL/Nal100.jpg,True,True,True
+593,melanoma (in situ),NBL/Nbl001.jpg,NBL/Nbl002.jpg,True,True,True
+594,melanoma (in situ),NBL/Nbl007.jpg,NBL/Nbl008.jpg,True,True,True
+595,melanoma (in situ),NBL/Nbl010.jpg,NBL/Nbl009.jpg,True,True,True
+596,melanoma (in situ),NBL/Nbl013.jpg,NBL/Nbl012.jpg,True,True,True
+597,melanoma (in situ),NBL/Nbl015.jpg,NBL/Nbl014.jpg,True,True,True
+598,melanoma (in situ),NBL/Nbl022.jpg,NBL/Nbl023.jpg,True,True,True
+599,melanoma (in situ),NBL/Nbl025.jpg,NBL/Nbl026.jpg,True,True,True
+600,melanoma (in situ),NBL/Nbl031.jpg,NBL/Nbl032.jpg,True,True,True
+601,melanoma (in situ),NFL/Nfl054.jpg,NFL/Nfl053.jpg,True,True,True
+602,melanoma (in situ),NGL/Ngl002.jpg,NGL/Ngl001.jpg,True,True,True
+603,melanoma (in situ),NGL/NGL010.JPG,NGL/NGL009.JPG,True,True,True
+604,melanoma (in situ),NGL/Ngl062.jpg,NGL/Ngl061.jpg,True,True,True
+605,melanoma (in situ),NGL/Ngl068.jpg,NGL/Ngl067.jpg,True,True,True
+606,melanoma (in situ),NGL/Ngl084.jpg,NGL/Ngl083.jpg,True,True,True
+607,melanoma (in situ),NHL/Nhl009.jpg,NHL/Nhl008.jpg,True,True,True
+608,melanoma (in situ),NIL/Nil031.jpg,NIL/Nil030.jpg,True,True,True
+609,melanoma (in situ),NIL/Nil080.jpg,NIL/Nil079.jpg,True,True,True
+610,melanoma (in situ),NIL/Nil084.jpg,NIL/Nil083.jpg,True,True,True
+611,melanoma (in situ),Adl/Adl301.jpg,Adl/Adl300.jpg,True,True,True
+612,melanoma (in situ),Ael/Ael496.jpg,Ael/Ael495.jpg,True,True,True
+613,melanoma (in situ),Gzl/gzl20.jpg,Gzl/gzl19.jpg,True,True,True
+614,melanoma (in situ),Gzl/gzl28.jpg,Gzl/gzl27.jpg,True,True,True
+615,melanoma (in situ),Gal/Gal240.jpg,Gal/Gal239.jpg,True,True,True
+616,melanoma (in situ),Gal/Gal039.jpg,Gal/Gal038.jpg,True,True,True
+617,melanoma (in situ),Gal/Gal185.jpg,Gal/Gal184.jpg,True,True,True
+618,melanoma (in situ),FBL/FBL026.JPG,FBL/Fbl025.jpg,True,True,True
+619,melanoma (in situ),FBL/Fbl028.jpg,FBL/Fbl027.jpg,True,True,True
+620,melanoma (in situ),FCL/Fcl022.jpg,FCL/FCL021.JPG,True,True,True
+621,melanoma (in situ),FCL/Fcl040.jpg,FCL/Fcl039.jpg,True,True,True
+622,melanoma (in situ),FCL/Fcl044.jpg,FCL/Fcl043.jpg,True,True,True
+623,melanoma (in situ),FCL/FCL058.JPG,FCL/Fcl057.jpg,True,True,True
+624,melanoma (in situ),FCL/FCL074.JPG,FCL/FCL073.JPG,True,True,True
+625,melanoma (in situ),FFL/Ffl080.jpg,FFL/Ffl079.jpg,True,True,True
+626,melanoma (in situ),FDL/Fdl014.jpg,FDL/Fdl013.jpg,True,True,True
+627,melanoma (in situ),FDL/FDL036.JPG,FDL/FDL035.JPG,True,True,True
+628,melanoma (in situ),Gcl/Gcl003.jpg,Gcl/Gcl001.jpg,True,True,True
+629,melanoma (in situ),Gdl/Gdl037.jpg,Gdl/Gdl035.jpg,True,True,True
+630,melanoma (in situ),Ggl/Ggl036.jpg,Ggl/Ggl035.jpg,True,True,True
+631,melanoma (in situ),Ggl/Ggl068.jpg,Ggl/Ggl067.jpg,True,True,True
+632,melanoma (in situ),Fll/Fll085.jpg,Fll/Fll084.jpg,True,True,True
+633,melanoma (in situ),Fgl/Fgl018.jpg,Fgl/Fgl017.jpg,True,True,True
+634,melanoma (in situ),Fgl/Fgl029.jpg,Fgl/Fgl028.jpg,True,True,True
+635,melanoma (in situ),Fgl/Fgl057.jpg,Fgl/Fgl056.jpg,True,True,True
+636,melanoma (in situ),Fil/Fil004.jpg,Fil/Fil003.jpg,True,True,True
+637,melanoma (in situ),Fll/Fll122.jpg,Fll/Fll121.jpg,True,True,True
+638,melanoma (in situ),Fil/Fil052.jpg,Fil/Fil051.jpg,True,True,True
+639,melanoma (in situ),Fil/Fil070.jpg,Fil/Fil069.jpg,True,True,True
+640,melanoma (in situ),New/newl053.jpg,New/newl052.jpg,True,True,True
+641,melanoma (less than 0.76 mm),NAL/Nal005.jpg,NAL/Nal007.jpg,True,True,True
+642,melanoma (less than 0.76 mm),NAL/Nal018.jpg,NAL/Nal017.jpg,True,True,True
+643,melanoma (less than 0.76 mm),NAL/Nal025.jpg,NAL/Nal026.jpg,True,True,True
+644,melanoma (less than 0.76 mm),NAL/Nal033.jpg,NAL/Nal034.jpg,True,True,True
+645,melanoma (less than 0.76 mm),NAL/Nal035.jpg,NAL/Nal036.jpg,True,True,True
+646,melanoma (less than 0.76 mm),NAL/Nal049.jpg,NAL/Nal050.jpg,True,True,True
+647,melanoma (less than 0.76 mm),NAL/Nal057.jpg,NAL/Nal056.jpg,True,True,True
+648,melanoma (less than 0.76 mm),NAL/Nal058.jpg,NAL/Nal060.jpg,True,True,True
+649,melanoma (less than 0.76 mm),NAL/Nal064.jpg,NAL/Nal065.jpg,True,True,True
+650,melanoma (less than 0.76 mm),NAL/Nal070.jpg,NAL/Nal068.jpg,True,True,True
+651,melanoma (less than 0.76 mm),NAL/Nal086.jpg,NAL/NAL085.JPG,True,True,True
+652,melanoma (less than 0.76 mm),NAL/Nal091.jpg,NAL/Nal092.jpg,True,True,True
+653,melanoma (less than 0.76 mm),NAL/nal095.jpg,NAL/Nal096.jpg,True,True,True
+654,melanoma (less than 0.76 mm),NAL/Nal097.jpg,NAL/nal097bis.jpg,True,True,True
+655,melanoma (less than 0.76 mm),NBL/Nbl004.jpg,NBL/Nbl003.jpg,True,True,True
+656,melanoma (less than 0.76 mm),NBL/Nbl006.jpg,NBL/Nbl005.jpg,True,True,True
+657,melanoma (less than 0.76 mm),NBL/Nbl017.jpg,NBL/Nbl018.jpg,True,True,True
+658,melanoma (less than 0.76 mm),NBL/Nbl019.jpg,NBL/NBL021.JPG,True,True,True
+659,melanoma (less than 0.76 mm),NBL/Nbl028.jpg,NBL/Nbl027.jpg,True,True,True
+660,melanoma (less than 0.76 mm),NBL/Nbl030.jpg,NBL/Nbl029.jpg,True,True,True
+661,melanoma (less than 0.76 mm),NBL/Nbl034.jpg,NBL/Nbl033.jpg,True,True,True
+662,melanoma (less than 0.76 mm),NFL/Nfl063.jpg,NFL/Nfl062.jpg,True,True,True
+663,melanoma (less than 0.76 mm),NFL/nfl070.jpg,NFL/Nfl069.jpg,True,True,True
+664,melanoma (less than 0.76 mm),NFL/nfl072.jpg,NFL/Nfl071.jpg,True,True,True
+665,melanoma (less than 0.76 mm),NGL/Ngl008.jpg,NGL/Ngl007.jpg,True,True,True
+666,melanoma (less than 0.76 mm),NGL/Ngl013.jpg,NGL/Ngl012.jpg,True,True,True
+667,melanoma (less than 0.76 mm),NGL/Ngl017.jpg,NGL/Ngl016.jpg,True,True,True
+668,melanoma (less than 0.76 mm),NGL/Ngl019.jpg,NGL/Ngl018.jpg,True,True,True
+669,melanoma (less than 0.76 mm),NGL/Ngl021.jpg,NGL/Ngl020.jpg,True,True,True
+670,melanoma (less than 0.76 mm),NGL/Ngl027.jpg,NGL/NGL026.JPG,True,True,True
+671,melanoma (less than 0.76 mm),NGL/Ngl039.jpg,NGL/Ngl038.jpg,True,True,True
+672,melanoma (less than 0.76 mm),NGL/Ngl055.jpg,NGL/Ngl054.jpg,True,True,True
+673,melanoma (less than 0.76 mm),NGL/Ngl064.jpg,NGL/Ngl063.jpg,True,True,True
+674,melanoma (less than 0.76 mm),NGL/Ngl100.jpg,NGL/Ngl099.jpg,True,True,True
+675,melanoma (less than 0.76 mm),NIL/Nil066.jpg,NIL/Nil065.jpg,True,True,True
+676,melanoma (less than 0.76 mm),NIL/Nil070.jpg,NIL/Nil069.jpg,True,True,True
+677,melanoma (less than 0.76 mm),NIL/Nil076.jpg,NIL/Nil075.jpg,True,True,True
+678,melanoma (less than 0.76 mm),NIL/Nil078.jpg,NIL/NIL077.JPG,True,True,True
+679,melanoma (less than 0.76 mm),NIL/Nil088.jpg,NIL/Nil087.jpg,True,True,True
+680,melanoma (less than 0.76 mm),NIL/Nil096.jpg,NIL/Nil095.jpg,True,True,True
+681,melanoma (less than 0.76 mm),NIL/Nil100.jpg,NIL/Nil099.jpg,True,True,True
+682,melanoma (less than 0.76 mm),NIL/Nil103.jpg,NIL/NIL101.JPG,True,True,True
+683,melanoma (less than 0.76 mm),NLL/Nll002.jpg,NLL/Nll001.jpg,True,True,True
+684,melanoma (less than 0.76 mm),NLL/Nll004.jpg,NLL/NLL003.JPG,True,True,True
+685,melanoma (less than 0.76 mm),NML/Nml022.jpg,NML/nml021bis.jpg,True,True,True
+686,melanoma (less than 0.76 mm),NML/Nml077.jpg,NML/Nml076.jpg,True,True,True
+687,melanoma (less than 0.76 mm),NML/Nml079.jpg,NML/Nml078.jpg,True,True,True
+688,melanoma (less than 0.76 mm),Adl/Adl305.jpg,Adl/Adl304.jpg,True,True,True
+689,melanoma (less than 0.76 mm),Adl/Adl313.jpg,Adl/Adl312.jpg,True,True,True
+690,melanoma (less than 0.76 mm),Ael/Ael490.jpg,Ael/Ael489.jpg,True,True,True
+691,melanoma (less than 0.76 mm),Ael/Ael492.jpg,Ael/Ael491.jpg,True,True,True
+692,melanoma (less than 0.76 mm),Ael/Ael504.jpg,Ael/Ael503.jpg,True,True,True
+693,melanoma (less than 0.76 mm),Gzl/gzl04.jpg,Gzl/gzl03.jpg,True,True,True
+694,melanoma (less than 0.76 mm),Gzl/gzl16.jpg,Gzl/gzl15.jpg,True,True,True
+695,melanoma (less than 0.76 mm),Gzl/gzl76.jpg,Gzl/gzl75.jpg,True,True,True
+696,melanoma (less than 0.76 mm),Gzl/gzl50.jpg,Gzl/gzl49.jpg,True,True,True
+697,melanoma (less than 0.76 mm),Gal/Gal108.jpg,Gal/Gal107.jpg,True,True,True
+698,melanoma (less than 0.76 mm),Gal/Gal113.jpg,Gal/Gal112.jpg,True,True,True
+699,melanoma (less than 0.76 mm),Gal/Gal146.jpg,Gal/Gal145.jpg,True,True,True
+700,melanoma (less than 0.76 mm),Gal/Gal257.jpg,Gal/Gal256.jpg,True,True,True
+701,melanoma (less than 0.76 mm),Gal/Gal211.jpg,Gal/Gal210.jpg,True,True,True
+702,melanoma (less than 0.76 mm),FAL/FAL066.JPG,FAL/Fal065.jpg,True,True,True
+703,melanoma (less than 0.76 mm),FAL/Fal078.jpg,FAL/Fal077.jpg,True,True,True
+704,melanoma (less than 0.76 mm),FBL/FBL046.JPG,FBL/Fbl045.jpg,True,True,True
+705,melanoma (less than 0.76 mm),FBL/Fbl050.jpg,FBL/Fbl049.jpg,True,True,True
+706,melanoma (less than 0.76 mm),FBL/FBL058.JPG,FBL/Fbl057.jpg,True,True,True
+707,melanoma (less than 0.76 mm),Fll/Fll027.jpg,Fll/Fll026.jpg,True,True,True
+708,melanoma (less than 0.76 mm),FBL/Fbl082.jpg,FBL/Fbl081.jpg,True,True,True
+709,melanoma (less than 0.76 mm),FCL/Fcl026.jpg,FCL/FCL025.JPG,True,True,True
+710,melanoma (less than 0.76 mm),FCL/Fcl060.jpg,FCL/Fcl059.jpg,True,True,True
+711,melanoma (less than 0.76 mm),Fll/Fll045.jpg,Fll/Fll044.jpg,True,True,True
+712,melanoma (less than 0.76 mm),FCL/Fcl100.jpg,FCL/Fcl099.jpg,True,True,True
+713,melanoma (less than 0.76 mm),FEL/Fel098.jpg,FEL/Fel097.jpg,True,True,True
+714,melanoma (less than 0.76 mm),FFL/FFL020.JPG,FFL/Ffl019.jpg,True,True,True
+715,melanoma (less than 0.76 mm),FFL/Ffl092.jpg,FFL/Ffl091.jpg,True,True,True
+716,melanoma (less than 0.76 mm),FFL/Ffl094.jpg,FFL/Ffl093.jpg,True,True,True
+717,melanoma (less than 0.76 mm),Fll/Fll071.jpg,Fll/Fll070.jpg,True,True,True
+718,melanoma (less than 0.76 mm),FDL/Fdl056.jpg,FDL/FDL055.JPG,True,True,True
+719,melanoma (less than 0.76 mm),Gbl/Gbl009.jpg,Gbl/Gbl006.jpg,True,True,True
+720,melanoma (less than 0.76 mm),Gcl/Gcl094.jpg,Gcl/Gcl093.jpg,True,True,True
+721,melanoma (less than 0.76 mm),Gdl/Gdl014.jpg,Gdl/Gdl013.jpg,True,True,True
+722,melanoma (less than 0.76 mm),Gdl/Gdl021.jpg,Gdl/Gdl019.jpg,True,True,True
+723,melanoma (less than 0.76 mm),Gdl/Gdl025.jpg,Gdl/Gdl024.jpg,True,True,True
+724,melanoma (less than 0.76 mm),Ggl/Ggl050.jpg,Ggl/Ggl049.jpg,True,True,True
+725,melanoma (less than 0.76 mm),Ggl/Ggl058.jpg,Ggl/Ggl057.jpg,True,True,True
+726,melanoma (less than 0.76 mm),Fll/Fll097.jpg,Fll/Fll096.jpg,True,True,True
+727,melanoma (less than 0.76 mm),Fgl/Fgl082.jpg,Fgl/Fgl081.jpg,True,True,True
+728,melanoma (less than 0.76 mm),Fgl/Fgl083.jpg,Fgl/Fgl085.jpg,True,True,True
+729,melanoma (less than 0.76 mm),Fhl/Fhl046.jpg,Fhl/Fhl045.jpg,True,True,True
+730,melanoma (less than 0.76 mm),Fll/Fll108.jpg,Fll/Fll107.jpg,True,True,True
+731,melanoma (less than 0.76 mm),Fil/Fil006.jpg,Fil/Fil005.jpg,True,True,True
+732,melanoma (less than 0.76 mm),Fll/Fll116.jpg,Fll/Fll115.jpg,True,True,True
+733,melanoma (less than 0.76 mm),Fll/Fll118.jpg,Fll/Fll117.jpg,True,True,True
+734,melanoma (less than 0.76 mm),Fil/Fil032.jpg,Fil/Fil031.jpg,True,True,True
+735,melanoma (less than 0.76 mm),Fll/Fll132.jpg,Fll/Fll131.jpg,True,True,True
+736,melanoma (less than 0.76 mm),New/newl014.jpg,New/newl013.jpg,True,True,True
+737,melanoma (less than 0.76 mm),New/newl032.jpg,New/newl031.jpg,True,True,True
+738,melanoma (less than 0.76 mm),New/newl043.jpg,New/newl042.jpg,True,True,True
+739,melanoma (less than 0.76 mm),New/newl047.jpg,New/newl046.jpg,True,True,True
+740,melanoma (less than 0.76 mm),New/newl049.jpg,New/newl048.jpg,True,True,True
+741,melanoma (less than 0.76 mm),New/newl051.jpg,New/newl050.jpg,True,True,True
+742,melanoma (less than 0.76 mm),New/newl059.jpg,New/newl058.jpg,True,True,True
+743,melanoma (0.76 to 1.5 mm),NAL/Nal002.jpg,NAL/Nal003.jpg,True,True,True
+744,melanoma (0.76 to 1.5 mm),NAL/Nal008.jpg,NAL/Nal009.jpg,True,True,True
+745,melanoma (0.76 to 1.5 mm),NBL/Nbl059.jpg,NBL/Nbl058.jpg,True,True,True
+746,melanoma (0.76 to 1.5 mm),NBL/Nbl060.jpg,NBL/Nbl061.jpg,True,True,True
+747,melanoma (0.76 to 1.5 mm),NBL/Nbl063.jpg,NBL/Nbl062.jpg,True,True,True
+748,melanoma (0.76 to 1.5 mm),NBL/Nbl065.jpg,NBL/Nbl066.jpg,True,True,True
+749,melanoma (0.76 to 1.5 mm),NGL/Ngl004.jpg,NGL/NGL003.JPG,True,True,True
+750,melanoma (0.76 to 1.5 mm),NGL/NGL025.JPG,NGL/Ngl024.jpg,True,True,True
+751,melanoma (0.76 to 1.5 mm),NGL/Ngl041.jpg,NGL/Ngl040.jpg,True,True,True
+752,melanoma (0.76 to 1.5 mm),NGL/Ngl066.jpg,NGL/Ngl065.jpg,True,True,True
+753,melanoma (0.76 to 1.5 mm),NGL/Ngl088.jpg,NGL/Ngl087.jpg,True,True,True
+754,melanoma (0.76 to 1.5 mm),NIL/Nil064.jpg,NIL/NIL063.JPG,True,True,True
+755,melanoma (0.76 to 1.5 mm),NIL/Nil068.jpg,NIL/Nil067.jpg,True,True,True
+756,melanoma (0.76 to 1.5 mm),NIL/Nil082.jpg,NIL/Nil081.jpg,True,True,True
+757,melanoma (0.76 to 1.5 mm),NIL/Nil090.jpg,NIL/Nil089.jpg,True,True,True
+758,melanoma (0.76 to 1.5 mm),NIL/Nil093.jpg,NIL/Nil092.jpg,True,True,True
+759,melanoma (0.76 to 1.5 mm),NLL/nll014.jpg,NLL/Nll013.jpg,True,True,True
+760,melanoma (0.76 to 1.5 mm),NML/Nml024.jpg,NML/nml024bis.jpg,True,True,True
+761,melanoma (0.76 to 1.5 mm),NML/Nml073.jpg,NML/Nml072.jpg,True,True,True
+762,melanoma (0.76 to 1.5 mm),A1l/Aal002.jpg,A1l/Aal001.jpg,True,True,True
+763,melanoma (0.76 to 1.5 mm),A1l/Aal002bis.jpg,A1l/Aal001bis.jpg,True,True,True
+764,melanoma (0.76 to 1.5 mm),Ael/Ael494.jpg,Ael/Ael493.jpg,True,True,True
+765,melanoma (0.76 to 1.5 mm),Gzl/gzl12.jpg,Gzl/gzl11.jpg,True,True,True
+766,melanoma (0.76 to 1.5 mm),Gzl/gzl26.jpg,Gzl/gzl25.jpg,True,True,True
+767,melanoma (0.76 to 1.5 mm),Gal/Gal220.jpg,Gal/Gal219.jpg,True,True,True
+768,melanoma (0.76 to 1.5 mm),Gal/Gal262.jpg,Gal/Gal261.jpg,True,True,True
+769,melanoma (0.76 to 1.5 mm),Gal/Gal209.jpg,Gal/Gal208.jpg,True,True,True
+770,melanoma (0.76 to 1.5 mm),FAL/FAL006.JPG,FAL/Fal005.jpg,True,True,True
+771,melanoma (0.76 to 1.5 mm),FAL/FAL094.JPG,FAL/Fal093.jpg,True,True,True
+772,melanoma (0.76 to 1.5 mm),FBL/FBL020.JPG,FBL/Fbl019.jpg,True,True,True
+773,melanoma (0.76 to 1.5 mm),FCL/FCL056.JPG,FCL/Fcl055.jpg,True,True,True
+774,melanoma (0.76 to 1.5 mm),Fll/Fll047.jpg,Fll/Fll046.jpg,True,True,True
+775,melanoma (0.76 to 1.5 mm),FCL/FCL084.JPG,FCL/Fcl083.jpg,True,True,True
+776,melanoma (0.76 to 1.5 mm),FCL/Fcl092.jpg,FCL/Fcl091.jpg,True,True,True
+777,melanoma (0.76 to 1.5 mm),FFL/FFL068.JPG,FFL/Ffl067.jpg,True,True,True
+778,melanoma (0.76 to 1.5 mm),Fll/Fll069.jpg,Fll/Fll068.jpg,True,True,True
+779,melanoma (0.76 to 1.5 mm),Gbl/Gbl014.jpg,Gbl/Gbl013.jpg,True,True,True
+780,melanoma (0.76 to 1.5 mm),Gcl/Gcl058.jpg,Gcl/Gcl057.jpg,True,True,True
+781,melanoma (0.76 to 1.5 mm),Gdl/Gdl012.jpg,Gdl/Gdl011.jpg,True,True,True
+782,melanoma (0.76 to 1.5 mm),Gdl/Gdl023.jpg,Gdl/Gdl022.jpg,True,True,True
+783,melanoma (0.76 to 1.5 mm),Gdl/Gdl034.jpg,Gdl/Gdl033.jpg,True,True,True
+784,melanoma (0.76 to 1.5 mm),Gdl/Gdl089.jpg,Gdl/Gdl088.jpg,True,True,True
+785,melanoma (0.76 to 1.5 mm),Ggl/Ggl040.jpg,Ggl/Ggl039.jpg,True,True,True
+786,melanoma (0.76 to 1.5 mm),Ggl/Ggl054.jpg,Ggl/Ggl053.jpg,True,True,True
+787,melanoma (0.76 to 1.5 mm),Fgl/Fgl006.jpg,Fgl/Fgl032.jpg,True,True,True
+788,melanoma (0.76 to 1.5 mm),Fgl/Fgl061.jpg,Fgl/Fgl060.jpg,True,True,True
+789,melanoma (0.76 to 1.5 mm),Fil/Fil010.jpg,Fil/Fil009.jpg,True,True,True
+790,melanoma (0.76 to 1.5 mm),Fll/Fll126.jpg,Fll/Fll125.jpg,True,True,True
+791,melanoma (0.76 to 1.5 mm),Fll/Fll128.jpg,Fll/Fll127.jpg,True,True,True
+792,melanoma (0.76 to 1.5 mm),Fll/Fll130.jpg,Fll/Fll129.jpg,True,True,True
+793,melanoma (0.76 to 1.5 mm),Fll/Fll136.jpg,Fll/Fll135.jpg,True,True,True
+794,melanoma (0.76 to 1.5 mm),New/newl045.jpg,New/newl044.jpg,True,True,True
+795,melanoma (0.76 to 1.5 mm),New/newl055.jpg,New/newl054.jpg,True,True,True
+796,melanoma (more than 1.5 mm),NBL/Nbl037.jpg,NBL/Nbl035.jpg,True,True,True
+797,melanoma (more than 1.5 mm),NBL/Nbl040.jpg,NBL/Nbl039.jpg,True,True,True
+798,melanoma (more than 1.5 mm),NBL/Nbl044.jpg,NBL/NBL043.JPG,True,True,True
+799,melanoma (more than 1.5 mm),NBL/Nbl048.jpg,NBL/NBL047.JPG,True,True,True
+800,melanoma (more than 1.5 mm),NBL/NBL049.JPG,NBL/NBL049.JPG,True,True,True
+801,melanoma (more than 1.5 mm),NBL/Nbl054.jpg,NBL/Nbl055.jpg,True,True,True
+802,melanoma (more than 1.5 mm),NBL/Nbl074.jpg,NBL/Nbl073.jpg,True,True,True
+803,melanoma (more than 1.5 mm),NGL/Ngl006.jpg,NGL/NGL005.JPG,True,True,True
+804,melanoma (more than 1.5 mm),NGL/Ngl057.jpg,NGL/Ngl056.jpg,True,True,True
+805,melanoma (more than 1.5 mm),NGL/Ngl015.jpg,NGL/NGL014.JPG,True,True,True
+806,melanoma (more than 1.5 mm),NHL/Nhl017.jpg,NHL/NHL016.JPG,True,True,True
+807,melanoma (more than 1.5 mm),NIL/Nil062.jpg,NIL/Nil061.jpg,True,True,True
+808,melanoma (more than 1.5 mm),NIL/Nil086.jpg,NIL/Nil085.jpg,True,True,True
+809,melanoma (more than 1.5 mm),NML/Nml020.jpg,NML/nml019bis.jpg,True,True,True
+810,melanoma (more than 1.5 mm),NML/Nml081.jpg,NML/Nml080.jpg,True,True,True
+811,melanoma (more than 1.5 mm),Ael/Ael498.jpg,Ael/Ael497.jpg,True,True,True
+812,melanoma (more than 1.5 mm),Ael/Ael514.jpg,Ael/Ael513.jpg,True,True,True
+813,melanoma (more than 1.5 mm),Gzl/gzl64.jpg,Gzl/gzl63.jpg,True,True,True
+814,melanoma (more than 1.5 mm),Gzl/gzl78.jpg,Gzl/gzl77.jpg,True,True,True
+815,melanoma (more than 1.5 mm),FCL/FCL054.JPG,FCL/FCL053.JPG,True,True,True
+816,melanoma (more than 1.5 mm),FCl/Fcl068.jpg,FCL/FCL067.JPG,True,True,True
+817,melanoma (more than 1.5 mm),FDL/FDL052.JPG,FDL/Fdl051.jpg,True,True,True
+818,melanoma (more than 1.5 mm),Gcl/Gcl039.jpg,Gcl/Gcl038.jpg,True,True,True
+819,melanoma (more than 1.5 mm),Gcl/Gcl052.jpg,Gcl/Gcl051.jpg,True,True,True
+820,melanoma (more than 1.5 mm),Fgl/Fgl044.jpg,Fgl/Fgl043.jpg,True,True,True
+821,melanoma (more than 1.5 mm),Fil/Fil008.jpg,Fil/Fil007.jpg,True,True,True
+822,melanoma (more than 1.5 mm),Fil/Fil040.jpg,Fil/Fil039.jpg,True,True,True
+823,melanoma (more than 1.5 mm),New/newl036.jpg,New/newl035.jpg,True,True,True
+824,melanoma metastasis,NBL/NBL041.JPG,NBL/NBL041.JPG,True,True,True
+825,melanoma metastasis,NBL/Nbl046.jpg,NBL/Nbl045.jpg,True,True,True
+826,melanoma metastasis,FCL/Fcl016.jpg,FCL/Fcl015.jpg,True,True,True
+827,melanoma metastasis,NBL/Nbl042.jpg,NBL/Nbl042.jpg,True,True,True
+828,melanosis,NDL/Ndl091.jpg,NDL/Ndl090.jpg,True,True,True
+829,melanosis,NDL/Ndl094.jpg,NDL/Ndl095.jpg,True,True,True
+830,melanosis,NFL/Nfl038.jpg,NFL/Nfl037.jpg,True,True,True
+831,melanosis,Gzl/gzl72.jpg,Gzl/gzl71.jpg,True,True,True
+832,melanosis,Gal/Gal008.jpg,Gal/Gal007.jpg,True,True,True
+833,melanosis,Fgl/Fgl059.jpg,Fgl/Fgl059.jpg,True,True,True
+834,melanosis,Fhl/Fhl002.jpg,Fhl/Fhl002.jpg,True,True,True
+835,melanosis,Fhl/Fhl004.jpg,Fhl/Fhl003.jpg,True,True,True
+836,melanosis,Fhl/Fhl006.jpg,Fhl/Fhl005.jpg,True,True,True
+837,melanosis,Fhl/Fhl008.jpg,Fhl/Fhl007.jpg,True,True,True
+838,melanosis,Fhl/Fhl010.jpg,Fhl/Fhl009.jpg,True,True,True
+839,melanosis,Fhl/Fhl012.jpg,Fhl/Fhl012.jpg,True,True,True
+840,melanosis,Fhl/Fhl014.jpg,Fhl/Fhl013.jpg,True,True,True
+841,melanosis,Fhl/Fhl016.jpg,Fhl/Fhl015.jpg,True,True,True
+842,melanosis,Fhl/Fhl022.jpg,Fhl/Fhl021.jpg,True,True,True
+843,melanosis,Fhl/Fhl028.jpg,Fhl/Fhl027.jpg,True,True,True
+844,miscellaneous,NEL/Nel050.jpg,NEL/Nel050.jpg,True,True,True
+845,miscellaneous,FBL/FBL066.JPG,FBL/Fbl065.jpg,True,True,True
+846,miscellaneous,FFL/Ffl026.jpg,FFL/Ffl025.jpg,True,True,True
+847,miscellaneous,FDL/FDL068.JPG,FDL/Fdl067.jpg,True,True,True
+848,miscellaneous,New/newl002.jpg,New/newl001.jpg,True,True,True
+849,miscellaneous,New/newl028.jpg,New/newl027.jpg,True,True,True
+850,miscellaneous,New/newl041.jpg,New/newl040.jpg,True,True,True
+851,miscellaneous,NEL/Nel051.jpg,NEL/Nel051.jpg,True,True,True
+852,recurrent nevus,NDL/ndl085.jpg,NDL/ndl085bis.jpg,True,True,True
+853,recurrent nevus,NFL/Nfl074.jpg,NFL/Nfl073.jpg,True,True,True
+854,recurrent nevus,NML/Nml004.jpg,NML/Nml003.jpg,True,True,True
+855,recurrent nevus,NML/Nml071.jpg,NML/Nml070.jpg,True,True,True
+856,recurrent nevus,Gzl/gzl82.jpg,Gzl/gzl81.jpg,True,True,True
+857,recurrent nevus,FEL/Fel092.jpg,FEL/Fel091.jpg,True,True,True
+858,reed or spitz nevus,NDL/Ndl075.jpg,NDL/Ndl076.jpg,True,True,True
+859,reed or spitz nevus,NBL/Nbl088.jpg,NBL/Nbl087.jpg,True,True,True
+860,reed or spitz nevus,NBL/Nbl100.jpg,NBL/Nbl099.jpg,True,True,True
+861,reed or spitz nevus,NCL/Ncl020.jpg,NCL/Ncl019.jpg,True,True,True
+862,reed or spitz nevus,NCL/Ncl032.jpg,NCL/Ncl033.jpg,True,True,True
+863,reed or spitz nevus,NCL/Ncl078.jpg,NCL/NCL077.JPG,True,True,True
+864,reed or spitz nevus,NCL/Ncl093.jpg,NCL/Ncl094.jpg,True,True,True
+865,reed or spitz nevus,NCL/Ncl095.jpg,NCL/Ncl096.jpg,True,True,True
+866,reed or spitz nevus,NDL/Ndl046.jpg,NDL/Ndl045.jpg,True,True,True
+867,reed or spitz nevus,NDL/Ndl050.jpg,NDL/NDL049.JPG,True,True,True
+868,reed or spitz nevus,NDL/Ndl052.jpg,NDL/Ndl051.jpg,True,True,True
+869,reed or spitz nevus,NDL/Ndl054.jpg,NDL/NDL053.JPG,True,True,True
+870,reed or spitz nevus,NDL/Ndl056.jpg,NDL/Ndl055.jpg,True,True,True
+871,reed or spitz nevus,NDL/Ndl058.jpg,NDL/Ndl057.jpg,True,True,True
+872,reed or spitz nevus,NDL/Ndl060.jpg,NDL/Ndl059.jpg,True,True,True
+873,reed or spitz nevus,NDL/Ndl061.jpg,NDL/NDL062.JPG,True,True,True
+874,reed or spitz nevus,NDL/NDL063.JPG,NDL/NDL064.JPG,True,True,True
+875,reed or spitz nevus,NDL/Ndl068.jpg,NDL/Ndl067.jpg,True,True,True
+876,reed or spitz nevus,NDL/Ndl069.jpg,NDL/Ndl070.jpg,True,True,True
+877,reed or spitz nevus,NDL/Ndl071.jpg,NDL/Ndl072.jpg,True,True,True
+878,reed or spitz nevus,NDL/Ndl074.jpg,NDL/Ndl073.jpg,True,True,True
+879,reed or spitz nevus,NDL/Ndl079.jpg,NDL/Ndl080.jpg,True,True,True
+880,reed or spitz nevus,NDL/Ndl081.jpg,NDL/Ndl082.jpg,True,True,True
+881,reed or spitz nevus,NDL/Ndl083.jpg,NDL/Ndl084.jpg,True,True,True
+882,reed or spitz nevus,NGL/Ngl029.jpg,NGL/Ngl028.jpg,True,True,True
+883,reed or spitz nevus,NGL/Ngl031.jpg,NGL/Ngl030.jpg,True,True,True
+884,reed or spitz nevus,NGL/Ngl033.jpg,NGL/Ngl032.jpg,True,True,True
+885,reed or spitz nevus,NGL/Ngl037.jpg,NGL/Ngl036.jpg,True,True,True
+886,reed or spitz nevus,NGL/Ngl060.jpg,NGL/Ngl059.jpg,True,True,True
+887,reed or spitz nevus,NGL/Ngl078.jpg,NGL/Ngl077.jpg,True,True,True
+888,reed or spitz nevus,NIL/Nil004.jpg,NIL/Nil003.jpg,True,True,True
+889,reed or spitz nevus,NIL/Nil023.jpg,NIL/Nil022.jpg,True,True,True
+890,reed or spitz nevus,NIL/Nil029.jpg,NIL/Nil028.jpg,True,True,True
+891,reed or spitz nevus,NIL/Nil041.jpg,NIL/Nil040.jpg,True,True,True
+892,reed or spitz nevus,NIL/Nil058.jpg,NIL/Nil057.jpg,True,True,True
+893,reed or spitz nevus,NLL/Nll100.jpg,NLL/Nll099.jpg,True,True,True
+894,reed or spitz nevus,NML/Nml010.jpg,NML/NML009.JPG,True,True,True
+895,reed or spitz nevus,NML/Nml012.jpg,NML/NML011.JPG,True,True,True
+896,reed or spitz nevus,NML/Nml016.jpg,NML/NML015.JPG,True,True,True
+897,reed or spitz nevus,NML/Nml049.jpg,NML/Nml048.jpg,True,True,True
+898,reed or spitz nevus,NML/NML092.jpg,NML/NML091.jpg,True,True,True
+899,reed or spitz nevus,NML/Nml094.jpg,NML/Nml093.jpg,True,True,True
+900,reed or spitz nevus,NML/Nml096.jpg,NML/Nml095.jpg,True,True,True
+901,reed or spitz nevus,Ael/Ael421.jpg,Ael/Ael420.jpg,True,True,True
+902,reed or spitz nevus,A3l/Acl207.jpg,A3l/Acl206.jpg,True,True,True
+903,reed or spitz nevus,A3l/Acl225.jpg,A3l/Acl224.jpg,True,True,True
+904,reed or spitz nevus,A3l/Acl295.jpg,A3l/Acl294.jpg,True,True,True
+905,reed or spitz nevus,Adl/Adl358.jpg,Adl/Adl357.jpg,True,True,True
+906,reed or spitz nevus,Adl/Adl395.jpg,Adl/Adl394.jpg,True,True,True
+907,reed or spitz nevus,Adl/Adl399.jpg,Adl/Adl398.jpg,True,True,True
+908,reed or spitz nevus,Ael/Ael401.jpg,Ael/Ael400.jpg,True,True,True
+909,reed or spitz nevus,Ael/Ael405.jpg,Ael/Ael404.jpg,True,True,True
+910,reed or spitz nevus,Ael/Ael407.jpg,Ael/Ael406.jpg,True,True,True
+911,reed or spitz nevus,Ael/Ael465.jpg,Ael/Ael464.jpg,True,True,True
+912,reed or spitz nevus,Ael/Ael484.jpg,Ael/Ael483.jpg,True,True,True
+913,reed or spitz nevus,Gzl/gzl58.jpg,Gzl/gzl57.jpg,True,True,True
+914,reed or spitz nevus,Gzl/gzl14.jpg,Gzl/gzl13.jpg,True,True,True
+915,reed or spitz nevus,Gal/Gal191.jpg,Gal/Gal190.jpg,True,True,True
+916,reed or spitz nevus,Gal/Gal222.jpg,Gal/Gal221.jpg,True,True,True
+917,reed or spitz nevus,Gal/Gal238.jpg,Gal/Gal237.jpg,True,True,True
+918,reed or spitz nevus,FAL/FAL070.JPG,FAL/Fal069.jpg,True,True,True
+919,reed or spitz nevus,FBL/Fbl018.jpg,FBL/Fbl017.jpg,True,True,True
+920,reed or spitz nevus,FBL/Fbl040.jpg,FBL/Fbl039.jpg,True,True,True
+921,reed or spitz nevus,FBL/FBL042.JPG,FBL/Fbl041.jpg,True,True,True
+922,reed or spitz nevus,FEL/Fel038.jpg,FEL/Fel037.jpg,True,True,True
+923,reed or spitz nevus,FEL/Fel074.jpg,FEL/Fel073.jpg,True,True,True
+924,reed or spitz nevus,FEL/Fel080.jpg,FEL/Fel079.jpg,True,True,True
+925,reed or spitz nevus,FFL/Ffl034.jpg,FFL/Ffl033.jpg,True,True,True
+926,reed or spitz nevus,FFL/Ffl084.jpg,FFL/Ffl083.jpg,True,True,True
+927,reed or spitz nevus,Fll/Fll077.jpg,Fll/Fll076.jpg,True,True,True
+928,reed or spitz nevus,Ggl/Ggl026.jpg,Ggl/Ggl025.jpg,True,True,True
+929,reed or spitz nevus,Ggl/Ggl010.jpg,Ggl/Ggl009.jpg,True,True,True
+930,reed or spitz nevus,Fgl/Fgl023.jpg,Fgl/Fgl025.jpg,True,True,True
+931,reed or spitz nevus,Fgl/Fgl037.jpg,Fgl/Fgl031.jpg,True,True,True
+932,reed or spitz nevus,Fgl/Fgl074.jpg,Fgl/Fgl073.jpg,True,True,True
+933,reed or spitz nevus,Fgl/Fgl087.jpg,Fgl/Fgl091.jpg,True,True,True
+934,reed or spitz nevus,New/newl030.jpg,New/newl029.jpg,True,True,True
+935,reed or spitz nevus,New/newl034.jpg,New/newl033.jpg,True,True,True
+936,reed or spitz nevus,New/newl039.jpg,New/newl038.jpg,True,True,True
+937,seborrheic keratosis,NEL/Nel021.jpg,NEL/NEL022.JPG,True,True,True
+938,seborrheic keratosis,NEL/Nel023.jpg,NEL/Nel024.jpg,True,True,True
+939,seborrheic keratosis,NFL/Nfl006.jpg,NFL/Nfl005.jpg,True,True,True
+940,seborrheic keratosis,NFL/Nfl008.jpg,NFL/Nfl007.jpg,True,True,True
+941,seborrheic keratosis,NFL/Nfl010.jpg,NFL/Nfl009.jpg,True,True,True
+942,seborrheic keratosis,NFL/Nfl012.jpg,NFL/Nfl011.jpg,True,True,True
+943,seborrheic keratosis,NFL/Nfl014.jpg,NFL/NFL013.JPG,True,True,True
+944,seborrheic keratosis,NFL/Nfl016.jpg,NFL/Nfl015.jpg,True,True,True
+945,seborrheic keratosis,NFL/Nfl018.jpg,NFL/Nfl017.jpg,True,True,True
+946,seborrheic keratosis,NFL/Nfl020.jpg,NFL/Nfl019.jpg,True,True,True
+947,seborrheic keratosis,NFL/Nfl022.jpg,NFL/Nfl021.jpg,True,True,True
+948,seborrheic keratosis,NFL/Nfl024.jpg,NFL/NFL023.JPG,True,True,True
+949,seborrheic keratosis,NFL/Nfl026.jpg,NFL/Nfl025.jpg,True,True,True
+950,seborrheic keratosis,NFL/NFL028.JPG,NFL/Nfl027.jpg,True,True,True
+951,seborrheic keratosis,NML/Nml114.jpg,NML/Nml112.jpg,True,True,True
+952,seborrheic keratosis,A3l/Acl227.jpg,A3l/Acl226.jpg,True,True,True
+953,seborrheic keratosis,A3l/Acl229.jpg,A3l/Acl228.jpg,True,True,True
+954,seborrheic keratosis,A3l/Acl261.jpg,A3l/Acl260.jpg,True,True,True
+955,seborrheic keratosis,Ael/Ael409.jpg,Ael/Ael408.jpg,True,True,True
+956,seborrheic keratosis,Ael/Ael427.jpg,Ael/Ael426.jpg,True,True,True
+957,seborrheic keratosis,Ael/Ael488.jpg,Ael/Ael487.jpg,True,True,True
+958,seborrheic keratosis,A3l/Acl205.jpg,A3l/Acl204.jpg,True,True,True
+959,seborrheic keratosis,Gzl/gzl18.jpg,Gzl/gzl17.jpg,True,True,True
+960,seborrheic keratosis,Gzl/gzl30.jpg,Gzl/gzl29.jpg,True,True,True
+961,seborrheic keratosis,Gzl/gzl46.jpg,Gzl/gzl45.jpg,True,True,True
+962,seborrheic keratosis,Gal/Gal130.jpg,Gal/Gal129.jpg,True,True,True
+963,seborrheic keratosis,Gal/Gal173.jpg,Gal/Gal172.jpg,True,True,True
+964,seborrheic keratosis,Gal/Gal134.jpg,Gal/Gal133.jpg,True,True,True
+965,seborrheic keratosis,FAL/Fal048.jpg,FAL/Fal047.jpg,True,True,True
+966,seborrheic keratosis,FFL/FFL052.JPG,FFL/Ffl051.jpg,True,True,True
+967,seborrheic keratosis,FFL/Ffl070.jpg,FFL/Ffl069.jpg,True,True,True
+968,seborrheic keratosis,FDL/Fdl032.jpg,FDL/Fdl031.jpg,True,True,True
+969,seborrheic keratosis,FDL/Fdl058.jpg,FDL/Fdl057.jpg,True,True,True
+970,seborrheic keratosis,FDL/Fdl071.jpg,FDL/Fdl072.jpg,True,True,True
+971,seborrheic keratosis,FDL/Fdl074.jpg,FDL/Fdl073.jpg,True,True,True
+972,seborrheic keratosis,Ggl/Ggl022.jpg,Ggl/Ggl021.jpg,True,True,True
+973,seborrheic keratosis,Ggl/Ggl018.jpg,Ggl/Ggl017.jpg,True,True,True
+974,seborrheic keratosis,Ggl/Ggl020.jpg,Ggl/Ggl019.jpg,True,True,True
+975,seborrheic keratosis,Ggl/Ggl046.jpg,Ggl/Ggl045.jpg,True,True,True
+976,seborrheic keratosis,Ggl/Ggl066.jpg,Ggl/Ggl065.jpg,True,True,True
+977,seborrheic keratosis,Ggl/Ggl086.jpg,Ggl/Ggl085.jpg,True,True,True
+978,seborrheic keratosis,Fll/Fll104.jpg,Fll/Fll103.jpg,True,True,True
+979,seborrheic keratosis,Fhl/Fhl048.jpg,Fhl/Fhl047.jpg,True,True,True
+980,seborrheic keratosis,Fil/Fil080.jpg,Fil/Fil079.jpg,True,True,True
+981,seborrheic keratosis,FDL/Fdl060.jpg,FDL/Fdl059.jpg,True,True,True
+982,vascular lesion,NEL/Nel044.jpg,NEL/Nel043.jpg,True,True,True
+983,vascular lesion,NEL/NEL055.JPG,NEL/Nel054.jpg,True,True,True
+984,vascular lesion,NEL/Nel056.jpg,NEL/Nel057.jpg,True,True,True
+985,vascular lesion,NEL/Nel059.jpg,NEL/Nel058.jpg,True,True,True
+986,vascular lesion,NEL/Nel061.jpg,NEL/Nel060.jpg,True,True,True
+987,vascular lesion,NEL/Nel062.jpg,NEL/Nel063.jpg,True,True,True
+988,vascular lesion,NEL/Nel064.jpg,NEL/Nel065.jpg,True,True,True
+989,vascular lesion,NEL/Nel066.jpg,NEL/Nel067.jpg,True,True,True
+990,vascular lesion,NEL/Nel068.jpg,NEL/Nel069.jpg,True,True,True
+991,vascular lesion,NEL/Nel071.jpg,NEL/Nel070.jpg,True,True,True
+992,vascular lesion,NEL/Nel073.jpg,NEL/Nel072.jpg,True,True,True
+993,vascular lesion,NEL/Nel075.jpg,NEL/Nel074.jpg,True,True,True
+994,vascular lesion,NEL/Nel078.jpg,NEL/Nel079.jpg,True,True,True
+995,vascular lesion,NEL/Nel081.jpg,NEL/Nel080.jpg,True,True,True
+996,vascular lesion,NGL/Ngl082.jpg,NGL/Ngl081.jpg,True,True,True
+997,vascular lesion,NML/Nml041.jpg,NML/Nml040.jpg,True,True,True
+998,vascular lesion,NML/Nml108.jpg,NML/Nml107.jpg,True,True,True
+999,vascular lesion,A3l/Acl237.jpg,A3l/Acl236.jpg,True,True,True
+1000,vascular lesion,Ael/Ael459.jpg,Ael/Ael458.jpg,True,True,True
+1001,vascular lesion,Ael/Ael519bis.jpg,Ael/Ael518bis.jpg,True,True,True
+1002,vascular lesion,Gzl/gzl74.jpg,Gzl/gzl73.jpg,True,True,True
+1003,vascular lesion,Ggl/Ggl012.jpg,Ggl/Ggl011.jpg,True,True,True
+1004,vascular lesion,Ggl/Ggl014.jpg,Ggl/Ggl013.jpg,True,True,True
+1005,vascular lesion,Ggl/Ggl016.jpg,Ggl/Ggl015.jpg,True,True,True
+1006,vascular lesion,Ggl/Ggl032.jpg,Ggl/Ggl031.jpg,True,True,True
+1007,vascular lesion,Fhl/Fhl058.jpg,Fhl/Fhl057.jpg,True,True,True
+1008,vascular lesion,Fhl/Fhl060.jpg,Fhl/Fhl059.jpg,True,True,True
+1009,vascular lesion,Fil/Fil082.jpg,Fil/Fil081.jpg,True,True,True
+1010,vascular lesion,New/newl016.jpg,New/newl015.jpg,True,True,True
+1011,melanoma,Adl/Adl389.jpg,Adl/Adl388.jpg,True,True,True

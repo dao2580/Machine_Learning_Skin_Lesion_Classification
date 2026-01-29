@@ -1,0 +1,11 @@
+Meta path: C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\meta\meta.csv
+Image dir: C:\Users\Daonq\OneDrive\Documents\USTH\ML2\grouppro\derm7pt\release_v0\images
+Rows in meta: 1,011
+Columns: ['case_num', 'diagnosis', 'seven_point_score', 'pigment_network', 'streaks', 'pigmentation', 'regression_structures', 'dots_and_globules', 'blue_whitish_veil', 'vascular_structures', 'level_of_diagnostic_difficulty', 'elevation', 'location', 'sex', 'management', 'clinic', 'derm', 'case_id', 'notes']
+Using image column: derm
+Diagnosis column: diagnosis
+Duplicate entries by derm: 0
+Missing image files: 0 (missing_images.csv)
+Validation size: 1,011 (all existing images)
+Unreadable/corrupt images: 0 (bad_images.csv)
+Size outliers (1%-99% rule): 13 (size_outliers.csv)
